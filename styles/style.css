@@ -1,0 +1,61 @@
+
+/* ========================================
+   HOME PAGE
+======================================== */
+
+/* PROMOTIONAL BANNER - MOBILE FIRST */
+
+.home-page {
+  width: 100%;
+  padding: 20px 15px;
+}
+
+.promo-banner {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  overflow: hidden;
+  border-radius: var(--radius-medium);
+  background-color: var(--information-700);
+  color: var(--card-background);
+}
+
+.promo-content h1 {
+  max-width: 250px;
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.promo-content p {
+  max-width: 260px;
+  margin-bottom: 16px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.promo-button {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: var(--radius-small);
+  background-color: var(--primary-500);
+  color: var(--card-background);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.promo-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.promo-image img {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  object-fit: contain;
+}
