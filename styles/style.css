@@ -10,7 +10,7 @@
   padding: 20px;
   overflow: hidden;
   border-radius: var(--radius-medium);
-  background-color: var(--information-700);
+  background-color: var(--primary-400);
   color: var(--card-background);
 }
 
@@ -50,5 +50,237 @@
   width: 100%;
   max-width: 280px;
   height: auto;
+  object-fit: contain;
+}
+
+/* ========================================
+   PICK-UP AND DROP-OFF
+======================================== */
+
+.rental-section {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 0 15px;
+}
+
+/* RENTAL CARDS */
+
+.rental-card {
+  padding: 24px 20px;
+  border-radius: var(--radius-large);
+  background-color: var(--card-background);
+}
+
+/* RENTAL HEADINGS */
+
+.rental-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.rental-heading h2 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* PICK-UP AND DROP-OFF IMAGES */
+
+.rental-radio {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+/* RENTAL FIELDS */
+
+.rental-fields {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.rental-field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  padding: 0 10px;
+}
+
+.rental-field:first-child {
+  padding-left: 0;
+}
+
+.rental-field:last-child {
+  padding-right: 0;
+}
+
+.rental-field + .rental-field {
+  border-left: 1px solid var(--secondary-100);
+}
+
+/* FIELD LABELS */
+
+.rental-field label {
+  color: var(--secondary-900);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* FIELD INPUTS */
+
+.rental-field select,
+.rental-field input {
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  color: var(--secondary-400);
+  font-family: var(--font-primary);
+  font-size: 11px;
+}
+
+/* SWAP BUTTON */
+
+.rental-swap {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 1;
+  transform: translate(-50%, -50%);
+}
+
+.rental-swap button {
+  display: flex;
+  width: 64px;
+  height: 64px;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  border-radius: var(--radius-medium);
+  background-color: var(--primary-500);
+  box-shadow: 0 8px 16px rgb(53 99 233 / 20%);
+  cursor: pointer;
+}
+
+.rental-swap img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+/* ========================================
+  PICK-UP AND DROP-OFF
+======================================== */
+
+.rental-section {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 0 15px;
+}
+
+.rental-card {
+  padding: 24px 20px;
+  border-radius: var(--radius-large);
+  background-color: var(--card-background);
+}
+
+.rental-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.rental-heading h2 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.rental-radio {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.rental-fields {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.rental-field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  padding: 0 10px;
+}
+
+.rental-field:first-child {
+  padding-left: 0;
+}
+
+.rental-field:last-child {
+  padding-right: 0;
+}
+
+.rental-field + .rental-field {
+  border-left: 1px solid var(--secondary-100);
+}
+
+.rental-field label {
+  color: var(--secondary-900);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.rental-field select,
+.rental-field input {
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  color: var(--secondary-400);
+  font-family: var(--font-primary);
+  font-size: 11px;
+}
+
+/* SWAP BUTTON */
+
+.rental-swap {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 1;
+  transform: translate(-50%, -50%);
+}
+
+.rental-swap button {
+  display: flex;
+  width: 64px;
+  height: 64px;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  border-radius: var(--radius-medium);
+  background-color: var(--primary-500);
+  box-shadow: 0 8px 16px rgb(53 99 233 / 20%);
+  cursor: pointer;
+}
+
+.rental-swap img {
+  width: 24px;
+  height: 24px;
   object-fit: contain;
 }
