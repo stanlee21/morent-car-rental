@@ -1,6 +1,10 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <meta
+      name="description"
+      content="Discover and rent your ideal car with MORENT. Explore our selection of quality vehicles."
+    />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -9,11 +13,50 @@
       href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles/common.css">
-    <link rel="stylesheet" href="styles/style.css" />
     <link rel="stylesheet" href="styles/variables.css" />
+    <link rel="stylesheet" href="styles/common.css" />
+    <link rel="stylesheet" href="styles/style.css" />
 
     <title>Morent Car Rentals</title>
   </head>
-  <body></body>
+  <body>
+    <header class="site-header">
+      <div class="header-container">
+        <!-- top of the header -->
+        <div class="header-top">
+          <a href="index.html" class="logo"> MORENT </a>
+          <a
+            href="dashboard.html"
+            class="profile-link"
+            aria-label="Go to dashboard"
+          >
+            <img src="assets/images/profile/pin.jpeg" alt="" />
+          </a>
+        </div>
+        <!-- bottom header -->
+        <div class="header-bottom">
+          <form action="#" class="search-form" method="get">
+            <label for="site-search" class="visually-hidden">
+              Search for cars
+            </label>
+
+            <img
+              src="assets/icons/search 1=linear.png"
+              alt=""
+              class="search-icon"
+            />
+            <input
+              type="search"
+              id="site-search"
+              name="search"
+              placeholder="Search something here"
+            />
+          </form>
+          <button class="filter-button" type="button" aria-label="Open filters">
+            <img src="assets/icons/tool-linear.png" alt="" />
+          </button>
+        </div>
+      </div>
+    </header>
+  </body>
 </html>
