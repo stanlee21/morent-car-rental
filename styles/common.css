@@ -1,0 +1,154 @@
+/* ========================================
+  GLOBAL RESET
+======================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-primary);
+  background-color: var(--page-background);
+  color: var(--text-primary);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+/* ========================================
+  HEADER - MOBILE FIRST
+======================================== */
+
+.site-header {
+  width: 100%;
+  padding: 20px 15px;
+  background-color: var(--card-background);
+}
+
+.header-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* LOGO AND PROFILE */
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: var(--primary-500);
+  font-family: var(--font-primary);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.profile-link {
+  display: block;
+  width: 28px;
+  height: 28px;
+  overflow: hidden;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+
+.profile-link img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* SEARCH AND FILTER */
+
+.header-bottom {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-form {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  min-width: 0;
+  height: 30px;
+  gap: 8px;
+  padding: 0 12px;
+  border: 1px solid var(--secondary-100);
+  border-radius: var(--radius-medium);
+  background-color: var(--card-background);
+}
+
+.search-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.search-form input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--secondary-500);
+  font-size: 9px;
+}
+
+.search-form input::placeholder {
+  color: var(--secondary-400);
+  opacity: 1;
+}
+
+.search-form input::-webkit-search-cancel-button {
+  display: none;
+}
+
+/* FILTER BUTTON */
+
+.filter-button {
+  display: flex;
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid var(--secondary-100);
+  border-radius: var(--radius-medium);
+  background-color: var(--card-background);
+  cursor: pointer;
+}
+
+.filter-button img {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+
+/* ACCESSIBILITY */
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
