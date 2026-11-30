@@ -39,23 +39,23 @@ The **High Fidelity** page provides the desktop and mobile design references use
 
 ```text
 morent-car-rentals/
-├── assets
-│   ├── icons
-│   └── images
+├── assets/
+│   ├── icons/
+│   └── images/
 ├── category.html
 ├── dashboard.html
 ├── detail.html
 ├── index.html
 ├── payment.html
 ├── README.md
-└── styles
+└── styles/
+    ├── variables.css
+    ├── common.css
+    ├── style.css
     ├── category.css
-    ├── dashboard.css
     ├── detail.css
     ├── payment.css
-    └── style.css
-
-5 directories, 11 files
+    └── dashboard.css
 ```
 
 ## Features
