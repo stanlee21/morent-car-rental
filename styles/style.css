@@ -471,3 +471,26 @@
   font-size: 9px;
   text-decoration: line-through;
 }
+
+.show-more-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 24px;
+  padding: 0 4px;
+}
+
+.show-more-button {
+  display: inline-block;
+  padding: 10px 14px;
+  border-radius: var(--radius-small);
+  background-color: var(--primary-500);
+  color: var(--card-background);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.car-count {
+  color: var(--secondary-400);
+  font-size: 10px;
+}
