@@ -164,8 +164,12 @@
   object-fit: contain;
 }
 
-/* Popular cars section */
+/* ==============================
+  POPULAR CARS SECTION
+================================ */
+
 .popular-cars {
+  width: 100%;
   margin-top: 32px;
 }
 
@@ -188,8 +192,22 @@
   font-weight: 600;
 }
 
-/* CAR CARD GRID SECTION */
-.car-card {
+.popular-car-grid {
+  display: flex;
+  align-items: stretch;
+  gap: 16px;
+  width: 100%;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scrollbar-width: none;
+}
+
+.popular-car-grid::-webkit-scrollbar {
+  display: none;
+}
+
+.popular-car-grid .car-card {
+  flex: 0 0 70%;
   padding: 20px;
   border-radius: var(--radius-large);
   background-color: var(--card-background);
@@ -202,6 +220,7 @@
 }
 
 .car-card-header h3 {
+  color: var(--secondary-900);
   font-size: 16px;
   font-weight: 700;
 }
@@ -213,59 +232,73 @@
 }
 
 .favorite-icon {
-  width: 20px;
-  height: 20px;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
   object-fit: contain;
 }
+
+/* Car image */
 
 .car-image {
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: 100px;
+  width: 100%;
+  height: 120px;
   margin: 20px 0;
 }
 
 .car-image img {
   display: block;
   width: 100%;
-  max-width: 220px;
-  height: auto;
+  max-width: 260px;
+  height: 100%;
   object-fit: contain;
 }
+
+/* Car specifications */
 
 .car-details {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 8px;
-  margin-bottom: 20px;
+  width: 100%;
+  margin-bottom: 24px;
 }
 
 .car-spec {
   display: flex;
   align-items: center;
   gap: 4px;
+  flex-shrink: 0;
   color: var(--secondary-400);
-  font-size: 10px;
+  font-size: 11px;
+  white-space: nowrap;
 }
 
 .car-spec img {
   width: 16px;
   height: 16px;
+  flex-shrink: 0;
   object-fit: contain;
 }
+
+/* Price and rental button */
 
 .car-card-footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
 }
 
 .car-price {
-  font-size: 16px;
+  color: var(--secondary-900);
+  font-size: 18px;
   font-weight: 700;
+  white-space: nowrap;
 }
 
 .car-price span {
@@ -274,18 +307,29 @@
   font-weight: 400;
 }
 
-.strike-price {
-  font-size: 10px;
-  color: var(--secondary-500);
-  text-decoration: line-through;
-}
-
 .rent-button {
   display: inline-block;
-  padding: 10px 14px;
+  flex-shrink: 0;
+  padding: 12px 14px;
   border-radius: var(--radius-small);
   background-color: var(--primary-500);
   color: var(--card-background);
   font-size: 12px;
   font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* Discounted price */
+
+.price-strike {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.strike-price {
+  color: var(--secondary-400);
+  font-size: 11px;
+  text-decoration: line-through;
 }
