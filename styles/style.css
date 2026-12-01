@@ -274,6 +274,12 @@
   font-weight: 400;
 }
 
+.strike-price {
+  font-size: 10px;
+  color: var(--secondary-500);
+  text-decoration: line-through;
+}
+
 .rent-button {
   display: inline-block;
   padding: 10px 14px;
