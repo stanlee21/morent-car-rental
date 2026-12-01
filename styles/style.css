@@ -187,3 +187,99 @@
   font-size: 12px;
   font-weight: 600;
 }
+
+/* CAR CARD GRID SECTION */
+.car-card {
+  padding: 20px;
+  border-radius: var(--radius-large);
+  background-color: var(--card-background);
+}
+
+.car-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.car-card-header h3 {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.car-card-header p {
+  margin-top: 4px;
+  color: var(--secondary-400);
+  font-size: 12px;
+}
+
+.favorite-icon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.car-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100px;
+  margin: 20px 0;
+}
+
+.car-image img {
+  display: block;
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+  object-fit: contain;
+}
+
+.car-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.car-spec {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--secondary-400);
+  font-size: 10px;
+}
+
+.car-spec img {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+
+.car-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.car-price {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.car-price span {
+  color: var(--secondary-400);
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.rent-button {
+  display: inline-block;
+  padding: 10px 14px;
+  border-radius: var(--radius-small);
+  background-color: var(--primary-500);
+  color: var(--card-background);
+  font-size: 12px;
+  font-weight: 600;
+}
