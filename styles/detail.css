@@ -1,0 +1,90 @@
+/* Detail page */
+.detail-page {
+  width: 100%;
+  padding: 20px 15px;
+}
+
+/* Car image gallery */
+.car-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Main gallery card */
+.gallery-main {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 312px;
+  padding: 20px;
+  overflow: hidden;
+  border-radius: var(--radius-medium);
+  background-color: var(--information-700);
+  background-image: url("../assets/images/cars/BG.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+/* Car description */
+.gallery-overlay {
+  max-width: 260px;
+  color: var(--card-background);
+}
+
+.gallery-overlay h1 {
+  margin-bottom: 12px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.gallery-overlay p {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+/* Main car image */
+.main-car-image {
+  display: block;
+  align-self: center;
+  width: 85%;
+  max-width: 250px;
+  height: 90px;
+  margin-top: 16px;
+  object-fit: contain;
+}
+
+/* Gallery thumbnails */
+
+.gallery-thumbnails {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.gallery-thumbnails img {
+  display: block;
+  width: 100%;
+  height: 50px;
+  padding: 2px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-medium);
+  background-color: var(--card-background);
+  object-fit: cover;
+}
+
+.gallery-thumbnails .thumbnail-active {
+  outline: 2px solid var(--primary-500);
+  outline-offset: 2px;
+  border: 2px solid var(--primary-500);
+  padding: 8px;
+  background-color: var(--primary-500);
+  background-image: url("../assets/images/cars/BG.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  object-fit: contain;
+}
