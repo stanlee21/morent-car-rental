@@ -9,10 +9,71 @@
       href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles/common.css">
+    <link rel="stylesheet" href="styles/common.css" />
+    <link rel="stylesheet" href="styles/style.css">
     <link rel="stylesheet" href="styles/dashboard.css" />
-    <link rel="stylesheet" href="styles/variables.css">
+    <link rel="stylesheet" href="styles/variables.css" />
     <title>Dashboard</title>
   </head>
-  <body></body>
+  <body>
+    <header class="site-header category-header">
+      <div class="header-container">
+        <div class="header-top">
+          <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+
+          <label for="menu-toggle" class="hamburger-menu">
+            <img src="assets/icons/menu.png" alt="Open navigation menu" />
+          </label>
+
+          <a
+            href="dashboard.html"
+            class="profile-link"
+            aria-label="Go to dashboard"
+          >
+            <img src="assets/images/profile/pin.jpeg" alt="" />
+          </a>
+
+          <nav class="main-navigation">
+            <a href="index.html">Home</a>
+            <a href="category.html">Category</a>
+            <a href="detail.html">Car Details</a>
+            <a href="payment.html">Payment</a>
+            <a href="dashboard.html">Dashboard</a>
+          </nav>
+        </div>
+
+        <div class="header-brand">
+          <a href="index.html" class="logo">MORENT</a>
+        </div>
+
+        <div class="header-bottom">
+          <form action="#" class="search-form" method="get">
+            <label for="site-search" class="visually-hidden">
+              Search for cars
+            </label>
+
+            <img
+              src="assets/icons/search 1=linear.png"
+              alt=""
+              class="search-icon"
+            />
+
+            <input
+              type="search"
+              id="site-search"
+              name="search"
+              placeholder="Search something here"
+            />
+          </form>
+
+          <button class="filter-button" type="button" aria-label="Open filters">
+            <img src="assets/icons/setting-2.png" alt="" />
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main starts here -->
+    <main></main>
+  </body>
 </html>

@@ -20,11 +20,15 @@
     <title>Morent Car Rentals</title>
   </head>
   <body>
-    <header class="site-header">
+    <header class="site-header category-header">
       <div class="header-container">
-        <!-- top of the header -->
         <div class="header-top">
-          <a href="index.html" class="logo"> MORENT </a>
+          <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+
+          <label for="menu-toggle" class="hamburger-menu">
+            <img src="assets/icons/menu.png" alt="Open navigation menu" />
+          </label>
+
           <a
             href="dashboard.html"
             class="profile-link"
@@ -32,8 +36,20 @@
           >
             <img src="assets/images/profile/pin.jpeg" alt="" />
           </a>
+
+          <nav class="main-navigation">
+            <a href="index.html">Home</a>
+            <a href="category.html">Category</a>
+            <a href="detail.html">Car Details</a>
+            <a href="payment.html">Payment</a>
+            <a href="dashboard.html">Dashboard</a>
+          </nav>
         </div>
-        <!-- bottom header -->
+
+        <div class="header-brand">
+          <a href="index.html" class="logo">MORENT</a>
+        </div>
+
         <div class="header-bottom">
           <form action="#" class="search-form" method="get">
             <label for="site-search" class="visually-hidden">
@@ -45,6 +61,7 @@
               alt=""
               class="search-icon"
             />
+
             <input
               type="search"
               id="site-search"
@@ -52,8 +69,9 @@
               placeholder="Search something here"
             />
           </form>
+
           <button class="filter-button" type="button" aria-label="Open filters">
-            <img src="assets/icons/tool-linear.png" alt="" />
+            <img src="assets/icons/setting-2.png" alt="" />
           </button>
         </div>
       </div>
