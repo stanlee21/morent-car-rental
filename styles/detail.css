@@ -89,3 +89,94 @@
   object-fit: contain;
 }
 
+/* Car information */
+.car-information {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: var(--radius-medium);
+  background-color: var(--card-background);
+}
+
+/* Car name and rating */
+.car-information-header h2 {
+  margin-bottom: 8px;
+  color: var(--secondary-900);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.car-rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rating-stars {
+  color: #f9b23d;
+  font-size: 15px;
+  letter-spacing: 2px;
+}
+
+.empty-star {
+  color: var(--secondary-400);
+}
+
+.rating-review {
+  color: var(--secondary-400);
+  font-size: 12px;
+}
+
+/* Car description */
+.car-description {
+  margin-top: 20px;
+  color: var(--secondary-400);
+  font-size: 12px;
+  line-height: 2;
+}
+
+/* Car specifications */
+.car-specifications {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 12px;
+  margin-top: 16px;
+}
+
+.specification {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.specification span {
+  color: var(--secondary-400);
+  font-size: 12px;
+}
+
+.specification strong {
+  color: var(--secondary-900);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Rent button */
+.car-rent-action {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+.rent-now-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 140px;
+  min-height: 56px;
+  padding: 12px 24px;
+  border-radius: var(--radius-small);
+  background-color: var(--primary-500);
+  color: var(--card-background);
+  font-size: 14px;
+  font-weight: 600;
+}
