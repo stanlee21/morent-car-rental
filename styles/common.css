@@ -243,3 +243,46 @@ input {
   font-size: 9px;
   font-weight: 500;
 }
+
+/* Category and Detail page hamburger navigation */
+.category-header .header-top {
+  flex-wrap: wrap;
+}
+
+.category-header .menu-toggle {
+  display: none;
+}
+
+.category-header .hamburger-menu {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.category-header .hamburger-menu img {
+  display: block;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.category-header .main-navigation {
+  display: none;
+  flex-basis: 100%;
+}
+
+.category-header .menu-toggle:checked ~ .main-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: var(--radius-medium);
+  background-color: var(--card-background);
+}
+
+.category-header .main-navigation a {
+  color: var(--secondary-900);
+  font-size: 14px;
+  font-weight: 500;
+}
