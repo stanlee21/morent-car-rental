@@ -18,19 +18,15 @@
     <link rel="stylesheet" href="styles/style.css" />
 
     <title>MORENT | Category</title>
-    
   </head>
   <body>
-
     <header class="site-header category-header">
       <div class="header-container">
         <div class="header-top">
-          <label
-            for="menu-toggle"
-            class="hamburger-menu"
-            aria-label="Toggle navigation"
-          >
-            <img src="assets/icons/menu.png" alt="">
+          <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+
+          <label for="menu-toggle" class="hamburger-menu">
+            <img src="assets/icons/menu.png" alt="Open navigation menu" />
           </label>
 
           <a
@@ -40,6 +36,14 @@
           >
             <img src="assets/images/profile/pin.jpeg" alt="" />
           </a>
+
+          <nav class="main-navigation">
+            <a href="index.html">Home</a>
+            <a href="category.html">Category</a>
+            <a href="detail.html">Car Details</a>
+            <a href="payment.html">Payment</a>
+            <a href="dashboard.html">Dashboard</a>
+          </nav>
         </div>
 
         <div class="header-brand">
