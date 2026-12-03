@@ -287,7 +287,6 @@ input {
   font-weight: 500;
 }
 
-
 /* Billing Information */
 .billing-info {
   margin-top: 20px;
@@ -356,4 +355,69 @@ input {
 
 .form-group input::placeholder {
   color: var(--secondary-400);
+}
+
+/* Rental Information */
+.rental-info {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: var(--radius-medium);
+  background-color: var(--card-background);
+}
+
+/* Rental form */
+.rental-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Pick-Up and Drop-Off */
+.rental-option {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.rental-option-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rental-option-heading h3 {
+  color: var(--secondary-900);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Blue radio indicator */
+.radio-indicator {
+  display: block;
+  width: 10px;
+  height: 10px;
+  border: 3px solid var(--information-100);
+  border-radius: 50%;
+  background-color: var(--primary-500);
+}
+
+/* Location and time select fields */
+.form-group select {
+  width: 100%;
+  height: 44px;
+  padding: 0 14px;
+  border: none;
+  border-radius: var(--radius-small);
+  outline: none;
+  background-color: var(--page-background);
+  color: var(--secondary-400);
+  font-family: var(--font-primary);
+  font-size: 10px;
+}
+
+/* Date input */
+.form-group input[type="date"] {
+  color: var(--secondary-400);
+  font-family: var(--font-primary);
+  font-size: 10px;
 }
