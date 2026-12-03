@@ -1,0 +1,175 @@
+/* Payment page */
+.payment-page {
+  width: 100%;
+  padding: 20px 15px;
+}
+
+/* Rental Summary */
+.rental-summary {
+  width: 100%;
+  padding: 16px;
+  border-radius: var(--radius-medium);
+  background-color: var(--card-background);
+}
+
+/* Section heading */
+.section-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.section-heading h1 {
+  margin-bottom: 6px;
+  color: var(--secondary-900);
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 0;
+}
+
+.section-heading p {
+  color: var(--secondary-400);
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+/* Selected car */
+.summary-car {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.summary-car-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  width: 100px;
+  height: 65px;
+  overflow: hidden;
+  border-radius: var(--radius-small);
+  background-color: var(--primary-500);
+}
+
+.summary-car-image img {
+  display: block;
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+}
+
+.summary-car-details h2 {
+  margin-bottom: 6px;
+  color: var(--secondary-900);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.summary-rating {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.summary-rating span {
+  color: #f9b23d;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.summary-rating small {
+  color: var(--secondary-400);
+  font-size: 9px;
+}
+
+/* Price breakdown */
+.price-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price-row span {
+  color: var(--secondary-400);
+  font-size: 11px;
+}
+
+.price-row strong {
+  color: var(--secondary-900);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Promo code */
+.promo-code {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 14px;
+  padding: 10px;
+  border-radius: var(--radius-small);
+  background-color: var(--page-background);
+}
+
+.promo-code input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--secondary-900);
+  font-size: 10px;
+}
+
+.promo-code input::placeholder {
+  color: var(--secondary-400);
+}
+
+.promo-code button {
+  flex-shrink: 0;
+  border: none;
+  background: transparent;
+  color: var(--secondary-900);
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Total rental price */
+.total-price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.total-price h2 {
+  margin-bottom: 5px;
+  color: var(--secondary-900);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.total-price p {
+  color: var(--secondary-400);
+  font-size: 9px;
+}
+
+.total-price strong {
+  color: var(--secondary-900);
+  font-size: 18px;
+  font-weight: 700;
+  white-space: nowrap;
+}
