@@ -53,6 +53,32 @@
   object-fit: contain;
 }
 
+.promo-banner-container {
+  display: block;
+  width: calc(100% - 10px);
+  margin: 0 5px;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.promo-banner-container .promo-banner {
+  background-image: url("../assets/images/cars/ad1.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  min-height: 270px;
+  box-sizing: border-box;
+}
+
+.promo-banner-container .promo-banner-secondary {
+  display: none;
+}
+
+.promo-banner-container .promo-image {
+  display: none;
+}
+
 /* ========================================
   PICK-UP AND DROP-OFF
 ======================================== */
@@ -521,6 +547,21 @@
 
   .promo-banner-secondary {
     background-image: url("../assets/images/cars/BG.png");
+  }
+
+  .promo-banner-secondary .promo-car-image {
+    position: absolute;
+    right: 80px;
+    bottom: 20px;
+    width: 60%;
+    z-index: 0;
+  }
+
+  .promo-banner-secondary .promo-car-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
   }
 
   .promo-image {
