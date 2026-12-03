@@ -286,3 +286,74 @@ input {
   font-size: 14px;
   font-weight: 500;
 }
+
+
+/* Billing Information */
+.billing-info {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: var(--radius-medium);
+  background-color: var(--card-background);
+}
+
+/* Section heading */
+.payment-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.payment-section-heading h2 {
+  margin-bottom: 6px;
+  color: var(--secondary-900);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.payment-section-heading p {
+  color: var(--secondary-400);
+  font-size: 10px;
+}
+
+.payment-section-heading > span {
+  color: var(--secondary-400);
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+/* Billing form */
+.billing-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-group label {
+  color: var(--secondary-900);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.form-group input {
+  width: 100%;
+  height: 44px;
+  padding: 0 14px;
+  border: none;
+  border-radius: var(--radius-small);
+  outline: none;
+  background-color: var(--page-background);
+  color: var(--secondary-900);
+  font-size: 10px;
+}
+
+.form-group input::placeholder {
+  color: var(--secondary-400);
+}
