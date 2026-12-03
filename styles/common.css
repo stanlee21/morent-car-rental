@@ -508,3 +508,86 @@ input {
   height: 24px;
   object-fit: contain;
 }
+
+/* Confirmation */
+.confirmation {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: var(--radius-medium);
+  background-color: var(--card-background);
+}
+
+.confirmation-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.confirmation-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px;
+  border-radius: var(--radius-small);
+  background-color: var(--page-background);
+}
+
+.confirmation-checkbox input {
+  flex-shrink: 0;
+  width: 14px;
+  height: 14px;
+  margin-top: 2px;
+  accent-color: var(--primary-500);
+}
+
+.confirmation-checkbox span {
+  color: var(--secondary-900);
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+.confirm-rental-button {
+  margin-top: 16px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: var(--radius-small);
+  background-color: var(--primary-500);
+  color: var(--card-background);
+  font-family: var(--font-primary);
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Security Message */
+.security-message {
+  margin-top: 24px;
+  padding: 0 8px 16px;
+}
+
+.security-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 28px;
+  height: 28px;
+  margin-bottom: 12px;
+  border: 2px solid var(--secondary-900);
+  border-radius: 8px 8px 12px 12px;
+  color: var(--secondary-900);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.security-message h2 {
+  margin-bottom: 6px;
+  color: var(--secondary-900);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.security-message p {
+  color: var(--secondary-400);
+  font-size: 9px;
+  line-height: 1.7;
+}
