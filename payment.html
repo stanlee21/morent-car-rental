@@ -189,6 +189,86 @@
           </div>
         </form>
       </section>
+
+      <!-- Rental Information -->
+      <section class="rental-info">
+        <div class="payment-section-heading">
+          <div>
+            <h2>Rental Info</h2>
+            <p>Please select your rental date</p>
+          </div>
+
+          <span>Step 2 of 4</span>
+        </div>
+
+        <form class="rental-form">
+          <!-- Pick-Up -->
+          <div class="rental-option">
+            <div class="rental-option-heading">
+              <span class="radio-indicator"></span>
+              <h3>Pick - Up</h3>
+            </div>
+
+            <div class="form-group">
+              <label for="pickup-location">Locations</label>
+              <select id="pickup-location" name="pickup-location">
+                <option value="" selected disabled>Select your city</option>
+                <option value="yaounde">Yaoundé</option>
+                <option value="douala">Douala</option>
+                <option value="buea">Buea</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="pickup-time">Time</label>
+              <select id="pickup-time" name="pickup-time">
+                <option value="" selected disabled>Select your time</option>
+                <option value="09:00">09:00 AM</option>
+                <option value="12:00">12:00 PM</option>
+                <option value="15:00">03:00 PM</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="pickup-date">Date</label>
+              <input type="date" id="pickup-date" name="pickup-date" />
+            </div>
+          </div>
+
+          <!-- Drop-Off -->
+          <div class="rental-option">
+            <div class="rental-option-heading">
+              <span class="radio-indicator"></span>
+              <h3>Drop - Off</h3>
+            </div>
+
+            <div class="form-group">
+              <label for="dropoff-location">Locations</label>
+              <select id="dropoff-location" name="dropoff-location">
+                <option value="" selected disabled>Select your city</option>
+                <option value="yaounde">Yaoundé</option>
+                <option value="douala">Douala</option>
+                <option value="buea">Buea</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="dropoff-time">Time</label>
+              <select id="dropoff-time" name="dropoff-time">
+                <option value="" selected disabled>Select your time</option>
+                <option value="09:00">09:00 AM</option>
+                <option value="12:00">12:00 PM</option>
+                <option value="15:00">03:00 PM</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="dropoff-date">Date</label>
+              <input type="date" id="dropoff-date" name="dropoff-date" />
+            </div>
+          </div>
+        </form>
+      </section>
     </main>
 
     <!-- Shared Footer -->
