@@ -591,3 +591,155 @@ input {
   font-size: 9px;
   line-height: 1.7;
 }
+
+/* Hide desktop action icons on mobile */
+.header-actions {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .site-header {
+    min-height: 94px;
+    padding: 20px 60px;
+  }
+
+  .header-container {
+    display: grid;
+    grid-template-columns: 180px minmax(280px, 490px) 1fr 44px;
+    grid-template-areas: "brand search actions profile";
+    align-items: center;
+    gap: 32px;
+    max-width: 1440px;
+    min-height: 54px;
+    margin: 0 auto;
+  }
+
+  /* Logo */
+  .header-brand {
+    grid-area: brand;
+  }
+
+  .header-brand .logo {
+    font-size: 32px;
+    font-weight: 700;
+  }
+
+  /* Hide the mobile menu and navigation */
+  .header-top {
+    grid-area: profile;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+  }
+
+  .category-header .menu-toggle,
+  .category-header .hamburger-menu,
+  .category-header .main-navigation {
+    display: none;
+  }
+
+  .profile-link {
+    width: 44px;
+    height: 44px;
+  }
+
+  /* Search bar */
+  .header-bottom {
+    position: relative;
+    grid-area: search;
+    width: 100%;
+    margin: 0;
+  }
+
+  .search-form {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    height: 44px;
+    padding: 0 48px 0 18px;
+    border: 1px solid var(--secondary-100);
+    border-radius: 30px;
+    background-color: var(--card-background);
+  }
+
+  .search-icon {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+  }
+
+  .search-form input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 12px;
+  }
+
+  .filter-button {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+  }
+
+  .filter-button img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+  }
+
+  /* Favourite, notification and settings icons */
+  .header-actions {
+    grid-area: actions;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .header-actions a,
+  .header-actions button {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 1px solid var(--secondary-100);
+    border-radius: 50%;
+    background-color: var(--card-background);
+    cursor: pointer;
+  }
+
+  .header-actions img {
+    display: block;
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+  }
+
+  /* Notification indicator */
+  .header-actions button:first-of-type::after {
+    position: absolute;
+    top: 3px;
+    right: 4px;
+    width: 9px;
+    height: 9px;
+    border: 1px solid var(--card-background);
+    border-radius: 50%;
+    background-color: #ff4423;
+    content: "";
+  }
+}
