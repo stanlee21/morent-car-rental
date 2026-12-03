@@ -269,6 +269,97 @@
           </div>
         </form>
       </section>
+
+      <!-- Payment Method -->
+      <section class="payment-method">
+        <div class="payment-section-heading">
+          <div>
+            <h2>Payment Method</h2>
+            <p>Please enter your payment method</p>
+          </div>
+
+          <span>Step 3 of 4</span>
+        </div>
+
+        <form class="payment-form">
+          <!-- Credit Card -->
+          <div class="payment-option">
+            <div class="payment-option-heading">
+              <label>
+                <input
+                  type="radio"
+                  name="payment-method"
+                  value="credit-card"
+                  checked
+                />
+                Credit Card
+              </label>
+
+              <div class="card-brands">
+                <img src="assets/images/visa.png" alt="Visa" />
+                <img src="assets/images/mastercard.png" alt="Mastercard" />
+              </div>
+            </div>
+
+            <div class="card-details">
+              <div class="form-group">
+                <label for="card-number">Card Number</label>
+                <input
+                  type="text"
+                  id="card-number"
+                  name="card-number"
+                  placeholder="Card number"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="card-holder">Card Holder</label>
+                <input
+                  type="text"
+                  id="card-holder"
+                  name="card-holder"
+                  placeholder="Card holder"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="expiration-date">Expiration Date</label>
+                <input
+                  type="text"
+                  id="expiration-date"
+                  name="expiration-date"
+                  placeholder="DD / MM / YY"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="cvc">CVC</label>
+                <input type="text" id="cvc" name="cvc" placeholder="CVC" />
+              </div>
+            </div>
+          </div>
+
+          <!-- PayPal -->
+          <div class="alternative-payment">
+            <label>
+              <input type="radio" name="payment-method" value="paypal" />
+              PayPal
+            </label>
+
+            <img src="assets/images/paypal.png" alt="PayPal" />
+          </div>
+
+          <!-- Bitcoin -->
+          <div class="alternative-payment">
+            <label>
+              <input type="radio" name="payment-method" value="bitcoin" />
+              Bitcoin
+            </label>
+
+            <img src="assets/images/bitcoin.png" alt="Bitcoin" />
+          </div>
+        </form>
+      </section>
     </main>
 
     <!-- Shared Footer -->
