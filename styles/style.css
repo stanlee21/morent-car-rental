@@ -603,3 +603,30 @@
     padding: 12px 24px;
   }
 }
+
+/* ========================================
+  DESKTOP PICK-UP AND DROP-OFF
+======================================== */
+
+@media (min-width: 1024px) {
+  .rental-section {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 64px minmax(0, 1fr);
+    align-items: center;
+    gap: 32px;
+    width: calc(100% - 128px);
+    max-width: 1312px;
+    padding: 0;
+    margin: 32px auto 0;
+  }
+
+  .rental-card {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .rental-swap {
+    position: static;
+    transform: none;
+  }
+}
