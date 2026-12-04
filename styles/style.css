@@ -630,7 +630,9 @@
   /* POPULAR CARS - DESKTOP */
 
   .popular-cars {
-    margin-top: 40px;
+    width: calc(100% - 128px);
+    max-width: 1312px;
+    margin: 40px auto 0;
   }
 
   .section-heading {
