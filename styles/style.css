@@ -660,4 +660,81 @@
     min-width: 0;
     padding: 20px;
   }
+
+  /* RECOMMENDED CARS - DESKTOP */
+
+  .recommended-cars {
+    width: calc(100% - 128px);
+    max-width: 1312px;
+    margin: 40px auto 0;
+  }
+
+  .recommended-cars .section-heading {
+    margin-bottom: 24px;
+  }
+
+  .recommended-cars .section-heading h2 {
+    font-size: 20px;
+  }
+
+  .recommended-car-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 32px;
+    width: 100%;
+  }
+
+  .recommended-card {
+    width: 100%;
+    min-width: 0;
+    min-height: 320px;
+    padding: 20px;
+  }
+
+  .recommended-card-header h3 {
+  font-size: 18px;
+}
+
+.recommended-card-header p {
+  font-size: 13px;
+}
+
+.recommended-card-body {
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.recommended-car-image {
+  height: 120px;
+}
+
+.recommended-car-image img {
+  max-width: 220px;
+}
+
+.recommended-car-specs {
+  gap: 10px;
+}
+
+.recommended-car-specs .car-spec {
+  font-size: 12px;
+}
+
+.recommended-car-specs .car-spec img {
+  width: 16px;
+  height: 16px;
+}
+
+.recommended-card-footer .car-price {
+  font-size: 17px;
+}
+
+.recommended-card-footer .car-price span {
+  font-size: 11px;
+}
+
+.recommended-card-footer .rent-button {
+  padding: 10px 16px;
+  font-size: 13px;
+}
 }
