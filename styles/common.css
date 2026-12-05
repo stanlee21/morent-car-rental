@@ -742,4 +742,74 @@ input {
     background-color: #ff4423;
     content: "";
   }
+
+  .site-footer {
+    padding: 80px 64px 36px;
+    margin-top: 40px;
+  }
+
+  .footer-container {
+    max-width: 1312px;
+    margin: 0 auto;
+  }
+
+  .footer-container {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    column-gap: 100px;
+  }
+
+  .footer-brand {
+    margin-bottom: 0;
+  }
+
+  .footer-logo {
+    font-size: 28px;
+    margin-bottom: 24px;
+  }
+
+  .footer-brand p {
+    max-width: 300px;
+    font-size: 14px;
+  }
+
+  .footer-links {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 40px;
+    row-gap: 0;
+  }
+
+  .footer-link-group h2 {
+    font-size: 18px;
+    margin-bottom: 24px;
+  }
+
+  .footer-link-group ul {
+    gap: 20px;
+  }
+
+  .footer-link-group a {
+    font-size: 14px;
+  }
+
+  .footer-bottom {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 60px;
+    padding-top: 36px;
+    border-top: 1px solid var(--border-color);
+  }
+
+  .footer-legal {
+    order: 2;
+    gap: 40px;
+    margin-bottom: 0;
+  }
+
+  .footer-legal a,
+  .copyright {
+    font-size: 14px;
+  }
 }
