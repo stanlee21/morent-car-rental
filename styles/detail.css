@@ -1,0 +1,323 @@
+/* Detail page */
+.detail-page {
+  width: 100%;
+  padding: 20px 15px;
+}
+
+/* Car image gallery */
+.car-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Main gallery card */
+.gallery-main {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 312px;
+  padding: 20px;
+  overflow: hidden;
+  border-radius: var(--radius-medium);
+  background-color: var(--information-700);
+  background-image: url("../assets/images/cars/BG.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+/* Car description */
+.gallery-overlay {
+  max-width: 260px;
+  color: var(--card-background);
+}
+
+.gallery-overlay h1 {
+  margin-bottom: 12px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.gallery-overlay p {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+/* Main car image */
+.main-car-image {
+  display: block;
+  align-self: center;
+  width: 85%;
+  max-width: 250px;
+  height: 90px;
+  margin-top: 16px;
+  object-fit: contain;
+}
+
+/* Gallery thumbnails */
+
+.gallery-thumbnails {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.gallery-thumbnails img {
+  display: block;
+  width: 100%;
+  height: 50px;
+  padding: 2px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-medium);
+  background-color: var(--card-background);
+  object-fit: cover;
+}
+
+.gallery-thumbnails .thumbnail-active {
+  outline: 2px solid var(--primary-500);
+  outline-offset: 2px;
+  border: 2px solid var(--primary-500);
+  padding: 8px;
+  background-color: var(--primary-500);
+  background-image: url("../assets/images/cars/BG.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  object-fit: contain;
+}
+
+/* Car information */
+.car-information {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: var(--radius-medium);
+  background-color: var(--card-background);
+}
+
+/* Car name and rating */
+.car-information-header h2 {
+  margin-bottom: 8px;
+  color: var(--secondary-900);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.car-rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rating-stars {
+  color: #f9b23d;
+  font-size: 15px;
+  letter-spacing: 2px;
+}
+
+.empty-star {
+  color: var(--secondary-400);
+}
+
+.rating-review {
+  color: var(--secondary-400);
+  font-size: 12px;
+}
+
+/* Car description */
+.car-description {
+  margin-top: 20px;
+  color: var(--secondary-400);
+  font-size: 12px;
+  line-height: 2;
+}
+
+/* Car specifications */
+.car-specifications {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 12px;
+  margin-top: 16px;
+}
+
+.specification {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.specification span {
+  color: var(--secondary-400);
+  font-size: 12px;
+}
+
+.specification strong {
+  color: var(--secondary-900);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Rent button */
+.car-rent-action {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+.rent-now-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 140px;
+  min-height: 56px;
+  padding: 12px 24px;
+  border-radius: var(--radius-small);
+  background-color: var(--primary-500);
+  color: var(--card-background);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Reviews section */
+.car-reviews {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: var(--radius-medium);
+  background-color: var(--card-background);
+}
+
+/* Reviews heading */
+.reviews-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.reviews-header h2 {
+  color: var(--secondary-900);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.reviews-count {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 28px;
+  height: 22px;
+  border-radius: var(--radius-small);
+  background-color: var(--primary-500);
+  color: var(--card-background);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Individual review */
+.review-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+/* Reviewer profile image */
+.review-avatar {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
+  border-radius: 50%;
+}
+
+.review-avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Review content */
+.review-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.review-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.review-author h3 {
+  margin-bottom: 6px;
+  color: var(--secondary-900);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.review-author p {
+  color: var(--secondary-400);
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.review-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.review-date {
+  color: var(--secondary-400);
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+.review-stars {
+  color: #f9b23d;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.review-stars span {
+  color: var(--secondary-400);
+}
+
+/* Review text */
+.review-text {
+  margin-top: 14px;
+  color: var(--secondary-400);
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+/* Show all reviews */
+.show-reviews {
+  display: flex;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.show-reviews button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border: none;
+  background: transparent;
+  color: var(--secondary-400);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.show-reviews-arrow {
+  font-size: 16px;
+}

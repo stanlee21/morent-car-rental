@@ -9,10 +9,304 @@
       href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles/common.css">
+    <link rel="stylesheet" href="styles/variables.css" />
+    <link rel="stylesheet" href="styles/common.css" />
+    <link rel="stylesheet" href="styles/style.css" />
     <link rel="stylesheet" href="styles/dashboard.css" />
-    <link rel="stylesheet" href="styles/variables.css">
-    <title>Dashboard</title>
+    <title>MORENT | Dashboard</title>
   </head>
-  <body></body>
+  <body>
+    <header class="site-header category-header">
+      <div class="header-container">
+        <div class="header-top">
+          <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+
+          <label for="menu-toggle" class="hamburger-menu">
+            <img src="assets/icons/menu.png" alt="Open navigation menu" />
+          </label>
+
+          <a
+            href="dashboard.html"
+            class="profile-link"
+            aria-label="Go to dashboard"
+          >
+            <img src="assets/images/profile/pin.jpeg" alt="" />
+          </a>
+
+          <nav class="main-navigation">
+            <a href="index.html">Home</a>
+            <a href="category.html">Category</a>
+            <a href="detail.html">Car Details</a>
+            <a href="payment.html">Payment</a>
+            <a href="dashboard.html">Dashboard</a>
+          </nav>
+        </div>
+
+        <div class="header-brand">
+          <a href="index.html" class="logo">MORENT</a>
+        </div>
+
+        <div class="header-bottom">
+          <form action="#" class="search-form" method="get">
+            <label for="site-search" class="visually-hidden">
+              Search for cars
+            </label>
+
+            <img
+              src="assets/icons/search 1=linear.png"
+              alt=""
+              class="search-icon"
+            />
+
+            <input
+              type="search"
+              id="site-search"
+              name="search"
+              placeholder="Search something here"
+            />
+          </form>
+
+          <button class="filter-button" type="button" aria-label="Open filters">
+            <img src="assets/icons/setting-2.png" alt="" />
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main starts here -->
+    <main class="dashboard-page">
+      <!-- Detail Rental -->
+      <section class="detail-rental">
+        <h1>Detail Rental</h1>
+
+        <!-- Rental Map -->
+        <div class="rental-map">
+          <img
+            src="assets/icons/Maps.png"
+            alt="Map showing the rental pick-up and drop-off route"
+          />
+        </div>
+
+        <!-- Selected Car -->
+        <div class="dashboard-car">
+          <div class="dashboard-car-image">
+            <img src="assets/images/cars/Car (1).png" alt="Nissan GT-R" />
+          </div>
+
+          <div class="dashboard-car-details">
+            <h2>Nissan GT - R</h2>
+            <p>Sport Car</p>
+          </div>
+
+          <span class="car-reference">#9761</span>
+        </div>
+
+        <!-- Pick-Up Information -->
+        <div class="dashboard-rental-option">
+          <div class="rental-option-heading">
+            <span class="radio-indicator"></span>
+            <h3>Pick - Up</h3>
+          </div>
+
+          <div class="dashboard-rental-field">
+            <label>Locations</label>
+            <div class="rental-field-value">
+              <span>Kota Semarang</span>
+              <span>⌄</span>
+            </div>
+          </div>
+
+          <div class="dashboard-rental-field">
+            <label>Time</label>
+            <div class="rental-field-value">
+              <span>07.00</span>
+              <span>⌄</span>
+            </div>
+          </div>
+
+          <div class="dashboard-rental-field">
+            <label>Date</label>
+            <div class="rental-field-value">
+              <span>20 July 2022</span>
+              <span>⌄</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Drop-Off Information -->
+        <div class="dashboard-rental-option">
+          <div class="rental-option-heading">
+            <span class="radio-indicator dropoff-indicator"></span>
+            <h3>Drop - Off</h3>
+          </div>
+
+          <div class="dashboard-rental-field">
+            <label>Locations</label>
+            <div class="rental-field-value">
+              <span>Kota Semarang</span>
+              <span>⌄</span>
+            </div>
+          </div>
+
+          <div class="dashboard-rental-field">
+            <label>Time</label>
+            <div class="rental-field-value">
+              <span>01.00</span>
+              <span>⌄</span>
+            </div>
+          </div>
+
+          <div class="dashboard-rental-field">
+            <label>Date</label>
+            <div class="rental-field-value">
+              <span>21 July 2022</span>
+              <span>⌄</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Total Rental Price -->
+        <div class="dashboard-total">
+          <div>
+            <h2>Total Rental Price</h2>
+            <p>Overall price rental</p>
+          </div>
+
+          <strong>$80.00</strong>
+        </div>
+      </section>
+
+      <!-- Top 5 Car Rental -->
+      <section class="top-rental">
+        <div class="top-rental-header">
+          <h2>Top 5 Car Rental</h2>
+          <button type="button" aria-label="More options">•••</button>
+        </div>
+
+        <!-- Rental Chart Image -->
+        <div class="rental-chart">
+          <img
+            src="assets/icons/Chart (1).png"
+            alt="Doughnut chart showing 72,030 rental cars across five car categories"
+          />
+
+          <div class="chart-center">
+            <strong>72,030</strong>
+            <span>Rental Car</span>
+          </div>
+        </div>
+
+        <!-- Chart Legend -->
+        <div class="rental-chart-legend">
+          <div class="legend-item">
+            <span class="legend-dot sport-car-dot"></span>
+            <span>Sport Car</span>
+            <strong>17,439</strong>
+          </div>
+
+          <div class="legend-item">
+            <span class="legend-dot suv-dot"></span>
+            <span>SUV</span>
+            <strong>9,478</strong>
+          </div>
+
+          <div class="legend-item">
+            <span class="legend-dot coupe-dot"></span>
+            <span>Coupe</span>
+            <strong>18,197</strong>
+          </div>
+
+          <div class="legend-item">
+            <span class="legend-dot hatchback-dot"></span>
+            <span>Hatchback</span>
+            <strong>12,510</strong>
+          </div>
+
+          <div class="legend-item">
+            <span class="legend-dot mpv-dot"></span>
+            <span>MPV</span>
+            <strong>14,406</strong>
+          </div>
+        </div>
+      </section>
+
+      <!-- Recent Transaction -->
+      <section class="recent-transactions">
+        <div class="transaction-header">
+          <h2>Recent Transaction</h2>
+          <a href="#">View All</a>
+        </div>
+
+        <div class="transaction-list">
+          <!-- Transaction 1 -->
+          <article class="transaction-item">
+            <div class="transaction-car-image">
+              <img src="assets/images/cars/Car (1).png" alt="Nissan GT-R" />
+            </div>
+
+            <div class="transaction-details">
+              <h3>Nissan GT-R</h3>
+              <p>Sport Car</p>
+            </div>
+
+            <div class="transaction-payment">
+              <span>20 July</span>
+              <strong>$80.00</strong>
+            </div>
+          </article>
+
+          <!-- Transaction 2 -->
+          <article class="transaction-item">
+            <div class="transaction-car-image">
+              <img src="assets/images/cars/Car (2).png" alt="Koenigsegg" />
+            </div>
+
+            <div class="transaction-details">
+              <h3>Koenigsegg</h3>
+              <p>Sport Car</p>
+            </div>
+
+            <div class="transaction-payment">
+              <span>19 July</span>
+              <strong>$99.00</strong>
+            </div>
+          </article>
+
+          <!-- Transaction 3 -->
+          <article class="transaction-item">
+            <div class="transaction-car-image">
+              <img src="assets/images/cars/Car (3).png" alt="Rolls-Royce" />
+            </div>
+
+            <div class="transaction-details">
+              <h3>Rolls-Royce</h3>
+              <p>Sport Car</p>
+            </div>
+
+            <div class="transaction-payment">
+              <span>18 July</span>
+              <strong>$96.00</strong>
+            </div>
+          </article>
+
+          <!-- Transaction 4 -->
+          <article class="transaction-item">
+            <div class="transaction-car-image">
+              <img src="assets/images/cars/Car (4).png" alt="CR-V" />
+            </div>
+
+            <div class="transaction-details">
+              <h3>CR-V</h3>
+              <p>SUV</p>
+            </div>
+
+            <div class="transaction-payment">
+              <span>17 July</span>
+              <strong>$80.00</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
 </html>

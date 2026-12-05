@@ -9,10 +9,486 @@
       href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles/common.css">
-    <link rel="stylesheet" href="styles/detail.css" />
     <link rel="stylesheet" href="styles/variables.css" />
+    <link rel="stylesheet" href="styles/common.css" />
+    <link rel="stylesheet" href="styles/style.css" />
+    <link rel="stylesheet" href="styles/detail.css" />
     <title>Details</title>
   </head>
-  <body></body>
+  <body>
+    <header class="site-header category-header">
+      <div class="header-container">
+        <div class="header-top">
+          <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+
+          <label for="menu-toggle" class="hamburger-menu">
+            <img src="assets/icons/menu.png" alt="Open navigation menu" />
+          </label>
+
+          <a
+            href="dashboard.html"
+            class="profile-link"
+            aria-label="Go to dashboard"
+          >
+            <img src="assets/images/profile/pin.jpeg" alt="" />
+          </a>
+
+          <nav class="main-navigation">
+            <a href="index.html">Home</a>
+            <a href="category.html">Category</a>
+            <a href="detail.html">Car Details</a>
+            <a href="payment.html">Payment</a>
+            <a href="dashboard.html">Dashboard</a>
+          </nav>
+        </div>
+
+        <div class="header-brand">
+          <a href="index.html" class="logo">MORENT</a>
+        </div>
+
+        <div class="header-bottom">
+          <form action="#" class="search-form" method="get">
+            <label for="site-search" class="visually-hidden">
+              Search for cars
+            </label>
+
+            <img
+              src="assets/icons/search 1=linear.png"
+              alt=""
+              class="search-icon"
+            />
+
+            <input
+              type="search"
+              id="site-search"
+              name="search"
+              placeholder="Search something here"
+            />
+          </form>
+
+          <button class="filter-button" type="button" aria-label="Open filters">
+            <img src="assets/icons/setting-2.png" alt="" />
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main starts here -->
+    <main class="detail-page">
+      <!-- Car image gallery -->
+      <section class="car-gallery">
+        <div class="gallery-main">
+          <div class="gallery-overlay">
+            <h1>Sports car with the best design and acceleration</h1>
+            <p>
+              Safety and comfort while driving a futuristic and elegant sports
+              car.
+            </p>
+          </div>
+
+          <img
+            src="assets/images/cars/Car (1).png"
+            alt="Sports car available for rent"
+            class="main-car-image"
+          />
+        </div>
+
+        <div class="gallery-thumbnails">
+          <img
+            src="assets/images/cars/Car (1).png"
+            alt="View of the rental car from another angle"
+            class="thumbnail-active"
+          />
+
+          <img
+            src="assets/images/cars/View 3.png"
+            alt="Additional view of the rental car"
+          />
+
+          <img
+            src="assets/images/cars/View 2.png"
+            alt="Another view of the rental car"
+          />
+        </div>
+      </section>
+
+      <!-- Car information -->
+      <section class="car-information">
+        <div class="car-information-header">
+          <h2>Nissan GT-R</h2>
+
+          <div class="car-rating">
+            <span class="rating-stars"
+              >★★★★<span class="empty-star">☆</span></span
+            >
+            <span class="rating-review">440+ Reviewer</span>
+          </div>
+        </div>
+
+        <p class="car-description">
+          NISMO has become the embodiment of Nissan's outstanding performance,
+          inspired by the most unforgiving proving ground, the "racetrack".
+        </p>
+
+        <div class="car-specifications">
+          <div class="specification">
+            <span>Type Car</span>
+            <strong>Sport</strong>
+          </div>
+
+          <div class="specification">
+            <span>Capacity</span>
+            <strong>2 Person</strong>
+          </div>
+
+          <div class="specification">
+            <span>Steering</span>
+            <strong>Manual</strong>
+          </div>
+
+          <div class="specification">
+            <span>Gasoline</span>
+            <strong>70 L</strong>
+          </div>
+        </div>
+
+        <div class="car-rent-action">
+          <div class="price-strike">
+            <p class="car-price">$80.00 <span>/ day</span></p>
+            <p class="strike-price">$100.00</p>
+          </div>
+          <a href="detail.html" class="rent-button">Rental Now</a>
+        </div>
+      </section>
+
+      <!-- REVIEW SECTION -->
+      <section class="car-reviews">
+        <div class="reviews-header">
+          <h2>Reviews</h2>
+          <span class="reviews-count">13</span>
+        </div>
+
+        <!-- First review -->
+        <article class="review-card">
+          <div class="review-avatar">
+            <img src="assets/images/profile/pin.jpeg" alt="Alex Stanton" />
+          </div>
+
+          <div class="review-content">
+            <div class="review-details">
+              <div class="review-author">
+                <h3>Alex Stanton</h3>
+                <p>CEO at Bukalapak</p>
+              </div>
+
+              <div class="review-meta">
+                <span class="review-date">21 July 2022</span>
+                <span class="review-stars"> ★★★★<span>☆</span> </span>
+              </div>
+            </div>
+
+            <p class="review-text">
+              We are very happy with the service from the MORENT App. Morent has
+              a low price and also a large variety of cars.
+            </p>
+          </div>
+        </article>
+
+        <!-- Second review -->
+        <article class="review-card">
+          <div class="review-avatar">
+            <img src="assets/images/profile/pin.jpeg" alt="Skylar Dias" />
+          </div>
+
+          <div class="review-content">
+            <div class="review-details">
+              <div class="review-author">
+                <h3>Skylar Dias</h3>
+                <p>CEO at Amazon</p>
+              </div>
+
+              <div class="review-meta">
+                <span class="review-date">20 July 2022</span>
+                <span class="review-stars"> ★★★★<span>☆</span> </span>
+              </div>
+            </div>
+
+            <p class="review-text">
+              We are greatly helped by the services of the MORENT Application.
+              Morent has a low price and excellent customer service.
+            </p>
+          </div>
+        </article>
+
+        <!-- Show all reviews -->
+        <div class="show-reviews">
+          <button type="button">
+            Show All
+            <span class="show-reviews-arrow">⌄</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- RECENT CAR SECTION -->
+      <section class="popular-cars">
+        <div class="section-heading">
+          <h2>Popular Car</h2>
+          <a href="category.html">View All</a>
+        </div>
+
+        <!-- Popular car flex grid -->
+        <div class="popular-car-grid">
+          <article class="car-card">
+            <div class="car-card-header">
+              <div>
+                <h3>Koenigsegg</h3>
+                <p>Sport</p>
+              </div>
+
+              <img
+                src="assets/icons/fav 1=linear.png"
+                alt="Add to favourites"
+                class="favorite-icon"
+              />
+            </div>
+
+            <div class="car-image">
+              <img
+                src="assets/images/cars/image 7.png"
+                alt="Koenigsegg sports car"
+              />
+            </div>
+
+            <div class="car-details">
+              <div class="car-spec">
+                <img src="assets/icons/gaz-linear.png" alt="" />
+                <span>90L</span>
+              </div>
+
+              <div class="car-spec">
+                <img src="assets/icons/Property 1=linear.png" alt="" />
+                <span>Manual</span>
+              </div>
+
+              <div class="car-spec">
+                <img src="assets/icons/profile-2user.png" alt="" />
+                <span>2 People</span>
+              </div>
+            </div>
+
+            <div class="car-card-footer">
+              <p class="car-price">$99.00 <span>/ day</span></p>
+              <a href="detail.html" class="rent-button">Rental Now</a>
+            </div>
+          </article>
+
+          <!-- Second car card -->
+          <article class="car-card">
+            <div class="car-card-header">
+              <div>
+                <h3>NISSAN</h3>
+                <p>Sport</p>
+              </div>
+
+              <img
+                src="assets/icons/fav 1=linear.png"
+                alt="Add to favourites"
+                class="favorite-icon"
+              />
+            </div>
+
+            <div class="car-image">
+              <img
+                src="assets/images/cars/image 7.png"
+                alt="Koenigsegg sports car"
+              />
+            </div>
+
+            <div class="car-details">
+              <div class="car-spec">
+                <img src="assets/icons/gaz-linear.png" alt="" />
+                <span>80L</span>
+              </div>
+
+              <div class="car-spec">
+                <img src="assets/icons/Property 1=linear.png" alt="" />
+                <span>Manual</span>
+              </div>
+
+              <div class="car-spec">
+                <img src="assets/icons/profile-2user.png" alt="" />
+                <span>2 People</span>
+              </div>
+            </div>
+
+            <div class="car-card-footer">
+              <div class="price-strike">
+                <p class="car-price">$80.00 <span>/ day</span></p>
+                <p class="strike-price">$100.00</p>
+              </div>
+              <a href="detail.html" class="rent-button">Rental Now</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- RECOMMENDATION CAR SECTION -->
+      <section class="popular-cars">
+        <div class="section-heading">
+          <h2>Recommendation Car</h2>
+          <a href="category.html">View All</a>
+        </div>
+
+        <!-- Popular car flex grid -->
+        <div class="popular-car-grid">
+          <article class="car-card">
+            <div class="car-card-header">
+              <div>
+                <h3>CR - V</h3>
+                <p>SUV</p>
+              </div>
+
+              <img
+                src="assets/icons/fav 1=linear.png"
+                alt="Add to favourites"
+                class="favorite-icon"
+              />
+            </div>
+
+            <div class="car-image">
+              <img
+                src="assets/images/cars/Car (4).png"
+                alt="Koenigsegg sports car"
+              />
+            </div>
+
+            <div class="car-details">
+              <div class="car-spec">
+                <img src="assets/icons/gaz-linear.png" alt="" />
+                <span>90L</span>
+              </div>
+
+              <div class="car-spec">
+                <img src="assets/icons/Property 1=linear.png" alt="" />
+                <span>Manual</span>
+              </div>
+
+              <div class="car-spec">
+                <img src="assets/icons/profile-2user.png" alt="" />
+                <span>2 People</span>
+              </div>
+            </div>
+
+            <div class="car-card-footer">
+              <p class="car-price">$99.00 <span>/ day</span></p>
+              <a href="detail.html" class="rent-button">Rental Now</a>
+            </div>
+          </article>
+
+          <!-- Second car card -->
+          <article class="car-card">
+            <div class="car-card-header">
+              <div>
+                <h3>CR - V</h3>
+                <p>SUV</p>
+              </div>
+
+              <img
+                src="assets/icons/fav 1=linear.png"
+                alt="Add to favourites"
+                class="favorite-icon"
+              />
+            </div>
+
+            <div class="car-image">
+              <img
+                src="assets/images/cars/Car (8).png"
+                alt="Koenigsegg sports car"
+              />
+            </div>
+
+            <div class="car-details">
+              <div class="car-spec">
+                <img src="assets/icons/gaz-linear.png" alt="" />
+                <span>80L</span>
+              </div>
+
+              <div class="car-spec">
+                <img src="assets/icons/Property 1=linear.png" alt="" />
+                <span>Manual</span>
+              </div>
+
+              <div class="car-spec">
+                <img src="assets/icons/profile-2user.png" alt="" />
+                <span>2 People</span>
+              </div>
+            </div>
+
+            <div class="car-card-footer">
+              <div class="price-strike">
+                <p class="car-price">$80.00 <span>/ day</span></p>
+                <p class="strike-price">$100.00</p>
+              </div>
+              <a href="detail.html" class="rent-button">Rental Now</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">MORENT</a>
+
+          <p>
+            Our vision is to provide convenience and help increase your sales
+            business.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <div class="footer-link-group">
+            <h2>About</h2>
+            <ul>
+              <li><a href="#">How it works</a></li>
+              <li><a href="#">Featured</a></li>
+              <li><a href="#">Partnership</a></li>
+              <li><a href="#">Business Relation</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-link-group">
+            <h2>Socials</h2>
+            <ul>
+              <li><a href="#">Discord</a></li>
+              <li><a href="#">Instagram</a></li>
+              <li><a href="#">Twitter</a></li>
+              <li><a href="#">Facebook</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-link-group">
+            <h2>Community</h2>
+            <ul>
+              <li><a href="#">Events</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Podcast</a></li>
+              <li><a href="#">Invite a friend</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-legal">
+            <a href="#">Privacy &amp; Policy</a>
+            <a href="#">Terms &amp; Condition</a>
+          </div>
+
+          <p class="copyright">©2022 MORENT. All rights reserved</p>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>
