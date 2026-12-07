@@ -394,4 +394,10 @@
     height: 48px;
     padding: 0 16px;
   }
+
+  /* Increase Visa logo size */
+  .card-brands img {
+    width: 64px;
+    height: 32px;
+  }
 }
