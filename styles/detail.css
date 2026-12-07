@@ -348,14 +348,20 @@
   .detail-top-section {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    align-items: start;
+    align-items: stretch;
     gap: 32px;
   }
 
   .car-information {
+    display: flex;
+    flex-direction: column;
     margin-top: 0;
   }
 
+  .car-rent-action {
+    margin-top: auto;
+    padding-top: 24px;
+  }
   .gallery-main {
     min-height: 0;
     aspect-ratio: 1.37;
@@ -369,5 +375,36 @@
 
   .gallery-thumbnails img {
     height: 110px;
+  }
+
+  .car-information-header h2 {
+    font-size: 24px;
+  }
+
+  .rating-stars {
+    font-size: 18px;
+  }
+
+  .rating-review {
+    font-size: 14px;
+  }
+
+  .car-description {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .specification span,
+  .specification strong {
+    font-size: 15px;
+  }
+
+  .car-rent-action {
+    align-items: center;
+  }
+
+  .rent-now-button {
+    min-width: 150px;
+    font-size: 16px;
   }
 }
