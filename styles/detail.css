@@ -356,21 +356,40 @@
     display: flex;
     flex-direction: column;
     margin-top: 0;
+    padding: 28px;
   }
 
   .car-rent-action {
-    margin-top: auto;
-    padding-top: 24px;
+    align-items: center;
+    margin-top: 80px;
+    padding-top: 0;
   }
+
   .gallery-main {
     min-height: 0;
     aspect-ratio: 1.37;
   }
 
   .main-car-image {
-    width: 90%;
-    max-width: 340px;
-    height: 140px;
+    width: 100%;
+    max-width: 460px;
+    height: 180px;
+    margin-top: 24px;
+  }
+
+  .gallery-overlay {
+    max-width: 350px;
+  }
+
+  .gallery-overlay h1 {
+    font-size: 28px;
+    line-height: 1.4;
+  }
+
+  .gallery-overlay p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-top: 20px;
   }
 
   .gallery-thumbnails img {
@@ -378,25 +397,31 @@
   }
 
   .car-information-header h2 {
-    font-size: 24px;
+    font-size: 28px;
   }
 
   .rating-stars {
-    font-size: 18px;
+    font-size: 20px;
   }
 
   .rating-review {
-    font-size: 14px;
+    font-size: 16px;
   }
 
   .car-description {
-    font-size: 16px;
+    margin-top: 28px;
+    font-size: 18px;
     line-height: 1.8;
+  }
+
+  .car-specifications {
+    gap: 24px 20px;
+    margin-top: 28px;
   }
 
   .specification span,
   .specification strong {
-    font-size: 15px;
+    font-size: 17px;
   }
 
   .car-rent-action {
@@ -406,5 +431,76 @@
   .rent-now-button {
     min-width: 150px;
     font-size: 16px;
+  }
+
+  .car-price {
+    font-size: 24px;
+    font-weight: 700;
+  }
+
+  .car-price span {
+    font-size: 14px;
+    font-weight: 400;
+  }
+
+  .strike-price {
+    font-size: 14px;
+  }
+
+  .car-rent-action .rent-button {
+    min-width: 170px;
+    min-height: 64px;
+    font-size: 17px;
+  }
+
+  .car-reviews {
+    margin-top: 24px;
+    padding: 28px;
+  }
+
+  .reviews-header h2 {
+    font-size: 22px;
+  }
+
+  .reviews-count {
+    width: 32px;
+    height: 26px;
+    font-size: 14px;
+  }
+
+  .review-card {
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+
+  .review-avatar {
+    width: 48px;
+    height: 48px;
+  }
+
+  .review-author h3 {
+    font-size: 16px;
+  }
+
+  .review-author p {
+    font-size: 13px;
+  }
+
+  .review-date {
+    font-size: 12px;
+  }
+
+  .review-stars {
+    font-size: 16px;
+  }
+
+  .review-text {
+    margin-top: 12px;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .show-reviews button {
+    font-size: 14px;
   }
 }
