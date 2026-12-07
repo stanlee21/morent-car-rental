@@ -1,4 +1,8 @@
 /* Detail page */
+.filter-sidebar {
+  display: none;
+}
+
 .detail-page {
   width: 100%;
   padding: 20px 15px;
@@ -320,4 +324,19 @@
 
 .show-reviews-arrow {
   font-size: 16px;
+}
+
+@media (min-width: 1024px) {
+  .detail-page {
+    display: grid;
+    grid-template-columns: 248px minmax(0, 1fr);
+    align-items: stretch;
+    padding: 0;
+  }
+
+  .filter-sidebar {
+    display: block;
+    padding: 24px 22px;
+    background-color: var(--card-background);
+  }
 }
