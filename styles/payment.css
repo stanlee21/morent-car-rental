@@ -177,16 +177,8 @@
 /* PAYMENT PAGE - DESKTOP LAYOUT */
 @media (min-width: 1024px) {
   .payment-page {
-    display: grid;
-    grid-template-columns: minmax(0, 1.7fr) minmax(280px, 1fr);
-    grid-template-areas:
-      "billing summary"
-      "rental ."
-      "payment ."
-      "confirmation ."
-      "security .";
-    align-items: start;
-    gap: 20px;
+    position: relative;
+    display: block;
     width: calc(100% - 40px);
     max-width: 1312px;
     margin: 0 auto;
@@ -194,7 +186,26 @@
   }
 
   .rental-summary {
-    grid-area: summary;
+    position: absolute;
+    top: 20px;
+    right: 0;
+    width: calc(35% - 10px);
+  }
+
+  /* Left column sections */
+  .billing-info,
+  .rental-info,
+  .payment-method,
+  .confirmation,
+  .security-message {
+    width: calc(65% - 10px);
+  }
+
+  .billing-info,
+  .rental-info,
+  .payment-method,
+  .confirmation {
+    margin-top: 16px;
   }
 
   .billing-info {
@@ -204,7 +215,8 @@
 
   .rental-info {
     grid-area: rental;
-    margin-top: 0;
+    margin-top: 30px;
+    margin-bottom: 30px;
   }
 
   .payment-method {
@@ -314,7 +326,7 @@
     font-size: 13px;
   }
 
-  /* Billing form - two columns */
+  /* Billing form */
   .billing-form {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -338,6 +350,33 @@
   }
 
   .billing-form .form-group:nth-child(4) {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  /* Rental information */
+  .rental-option {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 20px;
+    row-gap: 20px;
+  }
+
+  .rental-option-heading {
+    grid-column: 1 / -1;
+  }
+
+  .rental-option .form-group:nth-child(2) {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .rental-option .form-group:nth-child(3) {
+    grid-column: 1;
+    grid-row: 3;
+  }
+
+  .rental-option .form-group:nth-child(4) {
     grid-column: 2;
     grid-row: 2;
   }
