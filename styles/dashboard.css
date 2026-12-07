@@ -388,6 +388,45 @@
 /* Desktop Dashboard */
 @media (min-width: 1024px) {
   .dashboard-sidebar {
-    display: block;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 250px;
+    min-height: 100%;
+    padding: 32px 24px;
+    background-color: var(--card-background);
+  }
+
+  .sidebar-section {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .sidebar-section h2 {
+    color: var(--secondary-400);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+  }
+
+  .sidebar-link {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 16px;
+    border-radius: var(--radius-small);
+    color: var(--secondary-400);
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .sidebar-link.active {
+    background-color: var(--primary-500);
+    color: #ffffff;
+  }
+
+  .logout-link {
+    margin-top: auto;
   }
 }
