@@ -84,4 +84,12 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 20px;
   }
+
+  .category-page .rental-section {
+    width: calc(100% - 40px);
+    max-width: none;
+    grid-template-columns: minmax(0, 1fr) 40px minmax(0, 1fr);
+    gap: 20px;
+    margin: 24px auto 0;
+  }
 }
