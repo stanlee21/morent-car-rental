@@ -73,367 +73,445 @@
       </div>
     </header>
 
-    <!-- Main starts here -->
     <main class="detail-page">
-      <!-- Car image gallery -->
-      <section class="car-gallery">
-        <div class="gallery-main">
-          <div class="gallery-overlay">
-            <h1>Sports car with the best design and acceleration</h1>
-            <p>
-              Safety and comfort while driving a futuristic and elegant sports
-              car.
+      
+      <!-- FILTER SIDEBAR -->
+      <aside class="filter-sidebar" aria-label="Car filters">
+
+        <section class="filter-group">
+          <h2>TYPE</h2>
+
+          <label class="filter-option">
+            <input type="checkbox" name="type" value="sport" checked />
+            <span>Sport <span>(10)</span></span>
+          </label>
+
+          <label class="filter-option">
+            <input type="checkbox" name="type" value="suv" checked />
+            <span>SUV <span>(12)</span></span>
+          </label>
+
+          <label class="filter-option">
+            <input type="checkbox" name="type" value="mpv" />
+            <span>MPV <span>(16)</span></span>
+          </label>
+
+          <label class="filter-option">
+            <input type="checkbox" name="type" value="sedan" />
+            <span>Sedan <span>(20)</span></span>
+          </label>
+
+          <label class="filter-option">
+            <input type="checkbox" name="type" value="coupe" />
+            <span>Coupe <span>(14)</span></span>
+          </label>
+
+          <label class="filter-option">
+            <input type="checkbox" name="type" value="hatchback" />
+            <span>Hatchback <span>(14)</span></span>
+          </label>
+        </section>
+
+        <!-- CAPACITY FILTER -->
+        <section class="filter-group">
+          <h2>CAPACITY</h2>
+
+          <label class="filter-option">
+            <input type="checkbox" name="capacity" value="2" checked />
+            <span>2 Person <span>(10)</span></span>
+          </label>
+
+          <label class="filter-option">
+            <input type="checkbox" name="capacity" value="4" />
+            <span>4 Person <span>(14)</span></span>
+          </label>
+
+          <label class="filter-option">
+            <input type="checkbox" name="capacity" value="6" />
+            <span>6 Person <span>(12)</span></span>
+          </label>
+
+          <label class="filter-option">
+            <input type="checkbox" name="capacity" value="8" checked />
+            <span>8 or More <span>(16)</span></span>
+          </label>
+        </section>
+
+        <!-- PRICE FILTER -->
+        <section class="filter-group price-filter">
+          <h2>PRICE</h2>
+
+          <input
+            type="range"
+            name="price"
+            min="0"
+            max="100"
+            value="80"
+            aria-label="Maximum price"
+          />
+
+          <p>Max. $100.00</p>
+        </section>
+      </aside>
+
+      <!-- MAIN DETAIL CONTENT -->
+      <div class="detail-main-content">
+        <!-- GALLERY AND CAR INFORMATION -->
+        <div class="detail-top-section">
+          <!-- CAR IMAGE GALLERY -->
+          <section class="car-gallery">
+            <div class="gallery-main">
+              <div class="gallery-overlay">
+                <h1>Sports car with the best design and acceleration</h1>
+                <p>
+                  Safety and comfort while driving a futuristic and elegant
+                  sports car.
+                </p>
+              </div>
+
+              <img
+                src="assets/images/cars/Car (1).png"
+                alt="Sports car available for rent"
+                class="main-car-image"
+              />
+            </div>
+
+            <div class="gallery-thumbnails">
+              <img
+                src="assets/images/cars/Car (1).png"
+                alt="View of the rental car from another angle"
+                class="thumbnail-active"
+              />
+
+              <img
+                src="assets/images/cars/View 3.png"
+                alt="Additional view of the rental car"
+              />
+
+              <img
+                src="assets/images/cars/View 2.png"
+                alt="Another view of the rental car"
+              />
+            </div>
+          </section>
+
+          <!-- CAR INFORMATION -->
+          <section class="car-information">
+            <div class="car-information-header">
+              <h2>Nissan GT-R</h2>
+
+              <div class="car-rating">
+                <span class="rating-stars">
+                  ★★★★<span class="empty-star">☆</span>
+                </span>
+                <span class="rating-review">440+ Reviewer</span>
+              </div>
+            </div>
+
+            <p class="car-description">
+              NISMO has become the embodiment of Nissan's outstanding
+              performance, inspired by the most unforgiving proving ground, the
+              "racetrack".
             </p>
-          </div>
 
-          <img
-            src="assets/images/cars/Car (1).png"
-            alt="Sports car available for rent"
-            class="main-car-image"
-          />
-        </div>
-
-        <div class="gallery-thumbnails">
-          <img
-            src="assets/images/cars/Car (1).png"
-            alt="View of the rental car from another angle"
-            class="thumbnail-active"
-          />
-
-          <img
-            src="assets/images/cars/View 3.png"
-            alt="Additional view of the rental car"
-          />
-
-          <img
-            src="assets/images/cars/View 2.png"
-            alt="Another view of the rental car"
-          />
-        </div>
-      </section>
-
-      <!-- Car information -->
-      <section class="car-information">
-        <div class="car-information-header">
-          <h2>Nissan GT-R</h2>
-
-          <div class="car-rating">
-            <span class="rating-stars"
-              >★★★★<span class="empty-star">☆</span></span
-            >
-            <span class="rating-review">440+ Reviewer</span>
-          </div>
-        </div>
-
-        <p class="car-description">
-          NISMO has become the embodiment of Nissan's outstanding performance,
-          inspired by the most unforgiving proving ground, the "racetrack".
-        </p>
-
-        <div class="car-specifications">
-          <div class="specification">
-            <span>Type Car</span>
-            <strong>Sport</strong>
-          </div>
-
-          <div class="specification">
-            <span>Capacity</span>
-            <strong>2 Person</strong>
-          </div>
-
-          <div class="specification">
-            <span>Steering</span>
-            <strong>Manual</strong>
-          </div>
-
-          <div class="specification">
-            <span>Gasoline</span>
-            <strong>70 L</strong>
-          </div>
-        </div>
-
-        <div class="car-rent-action">
-          <div class="price-strike">
-            <p class="car-price">$80.00 <span>/ day</span></p>
-            <p class="strike-price">$100.00</p>
-          </div>
-          <a href="detail.html" class="rent-button">Rental Now</a>
-        </div>
-      </section>
-
-      <!-- REVIEW SECTION -->
-      <section class="car-reviews">
-        <div class="reviews-header">
-          <h2>Reviews</h2>
-          <span class="reviews-count">13</span>
-        </div>
-
-        <!-- First review -->
-        <article class="review-card">
-          <div class="review-avatar">
-            <img src="assets/images/profile/pin.jpeg" alt="Alex Stanton" />
-          </div>
-
-          <div class="review-content">
-            <div class="review-details">
-              <div class="review-author">
-                <h3>Alex Stanton</h3>
-                <p>CEO at Bukalapak</p>
+            <div class="car-specifications">
+              <div class="specification">
+                <span>Type Car</span>
+                <strong>Sport</strong>
               </div>
 
-              <div class="review-meta">
-                <span class="review-date">21 July 2022</span>
-                <span class="review-stars"> ★★★★<span>☆</span> </span>
+              <div class="specification">
+                <span>Capacity</span>
+                <strong>2 Person</strong>
+              </div>
+
+              <div class="specification">
+                <span>Steering</span>
+                <strong>Manual</strong>
+              </div>
+
+              <div class="specification">
+                <span>Gasoline</span>
+                <strong>70 L</strong>
               </div>
             </div>
 
-            <p class="review-text">
-              We are very happy with the service from the MORENT App. Morent has
-              a low price and also a large variety of cars.
-            </p>
-          </div>
-        </article>
-
-        <!-- Second review -->
-        <article class="review-card">
-          <div class="review-avatar">
-            <img src="assets/images/profile/pin.jpeg" alt="Skylar Dias" />
-          </div>
-
-          <div class="review-content">
-            <div class="review-details">
-              <div class="review-author">
-                <h3>Skylar Dias</h3>
-                <p>CEO at Amazon</p>
-              </div>
-
-              <div class="review-meta">
-                <span class="review-date">20 July 2022</span>
-                <span class="review-stars"> ★★★★<span>☆</span> </span>
-              </div>
-            </div>
-
-            <p class="review-text">
-              We are greatly helped by the services of the MORENT Application.
-              Morent has a low price and excellent customer service.
-            </p>
-          </div>
-        </article>
-
-        <!-- Show all reviews -->
-        <div class="show-reviews">
-          <button type="button">
-            Show All
-            <span class="show-reviews-arrow">⌄</span>
-          </button>
-        </div>
-      </section>
-
-      <!-- RECENT CAR SECTION -->
-      <section class="popular-cars">
-        <div class="section-heading">
-          <h2>Popular Car</h2>
-          <a href="category.html">View All</a>
-        </div>
-
-        <!-- Popular car flex grid -->
-        <div class="popular-car-grid">
-          <article class="car-card">
-            <div class="car-card-header">
-              <div>
-                <h3>Koenigsegg</h3>
-                <p>Sport</p>
-              </div>
-
-              <img
-                src="assets/icons/fav 1=linear.png"
-                alt="Add to favourites"
-                class="favorite-icon"
-              />
-            </div>
-
-            <div class="car-image">
-              <img
-                src="assets/images/cars/image 7.png"
-                alt="Koenigsegg sports car"
-              />
-            </div>
-
-            <div class="car-details">
-              <div class="car-spec">
-                <img src="assets/icons/gaz-linear.png" alt="" />
-                <span>90L</span>
-              </div>
-
-              <div class="car-spec">
-                <img src="assets/icons/Property 1=linear.png" alt="" />
-                <span>Manual</span>
-              </div>
-
-              <div class="car-spec">
-                <img src="assets/icons/profile-2user.png" alt="" />
-                <span>2 People</span>
-              </div>
-            </div>
-
-            <div class="car-card-footer">
-              <p class="car-price">$99.00 <span>/ day</span></p>
-              <a href="detail.html" class="rent-button">Rental Now</a>
-            </div>
-          </article>
-
-          <!-- Second car card -->
-          <article class="car-card">
-            <div class="car-card-header">
-              <div>
-                <h3>NISSAN</h3>
-                <p>Sport</p>
-              </div>
-
-              <img
-                src="assets/icons/fav 1=linear.png"
-                alt="Add to favourites"
-                class="favorite-icon"
-              />
-            </div>
-
-            <div class="car-image">
-              <img
-                src="assets/images/cars/image 7.png"
-                alt="Koenigsegg sports car"
-              />
-            </div>
-
-            <div class="car-details">
-              <div class="car-spec">
-                <img src="assets/icons/gaz-linear.png" alt="" />
-                <span>80L</span>
-              </div>
-
-              <div class="car-spec">
-                <img src="assets/icons/Property 1=linear.png" alt="" />
-                <span>Manual</span>
-              </div>
-
-              <div class="car-spec">
-                <img src="assets/icons/profile-2user.png" alt="" />
-                <span>2 People</span>
-              </div>
-            </div>
-
-            <div class="car-card-footer">
+            <div class="car-rent-action">
               <div class="price-strike">
                 <p class="car-price">$80.00 <span>/ day</span></p>
                 <p class="strike-price">$100.00</p>
               </div>
               <a href="detail.html" class="rent-button">Rental Now</a>
             </div>
-          </article>
-        </div>
-      </section>
-
-      <!-- RECOMMENDATION CAR SECTION -->
-      <section class="popular-cars">
-        <div class="section-heading">
-          <h2>Recommendation Car</h2>
-          <a href="category.html">View All</a>
+          </section>
         </div>
 
-        <!-- Popular car flex grid -->
-        <div class="popular-car-grid">
-          <article class="car-card">
-            <div class="car-card-header">
-              <div>
-                <h3>CR - V</h3>
-                <p>SUV</p>
-              </div>
+        <!-- REVIEW SECTION -->
+        <section class="car-reviews">
+          <div class="reviews-header">
+            <h2>Reviews</h2>
+            <span class="reviews-count">13</span>
+          </div>
 
-              <img
-                src="assets/icons/fav 1=linear.png"
-                alt="Add to favourites"
-                class="favorite-icon"
-              />
+          <!-- FIRST REVIEW -->
+          <article class="review-card">
+            <div class="review-avatar">
+              <img src="assets/images/profile/pin.jpeg" alt="Alex Stanton" />
             </div>
 
-            <div class="car-image">
-              <img
-                src="assets/images/cars/Car (4).png"
-                alt="Koenigsegg sports car"
-              />
-            </div>
+            <div class="review-content">
+              <div class="review-details">
+                <div class="review-author">
+                  <h3>Alex Stanton</h3>
+                  <p>CEO at Bukalapak</p>
+                </div>
 
-            <div class="car-details">
-              <div class="car-spec">
-                <img src="assets/icons/gaz-linear.png" alt="" />
-                <span>90L</span>
+                <div class="review-meta">
+                  <span class="review-date">21 July 2022</span>
+                  <span class="review-stars">★★★★<span>☆</span></span>
+                </div>
               </div>
 
-              <div class="car-spec">
-                <img src="assets/icons/Property 1=linear.png" alt="" />
-                <span>Manual</span>
-              </div>
-
-              <div class="car-spec">
-                <img src="assets/icons/profile-2user.png" alt="" />
-                <span>2 People</span>
-              </div>
-            </div>
-
-            <div class="car-card-footer">
-              <p class="car-price">$99.00 <span>/ day</span></p>
-              <a href="detail.html" class="rent-button">Rental Now</a>
+              <p class="review-text">
+                We are very happy with the service from the MORENT App. Morent
+                has a low price and also a large variety of cars.
+              </p>
             </div>
           </article>
 
-          <!-- Second car card -->
-          <article class="car-card">
-            <div class="car-card-header">
-              <div>
-                <h3>CR - V</h3>
-                <p>SUV</p>
-              </div>
-
-              <img
-                src="assets/icons/fav 1=linear.png"
-                alt="Add to favourites"
-                class="favorite-icon"
-              />
+          <!-- SECOND REVIEW -->
+          <article class="review-card">
+            <div class="review-avatar">
+              <img src="assets/images/profile/pin.jpeg" alt="Skylar Dias" />
             </div>
 
-            <div class="car-image">
-              <img
-                src="assets/images/cars/Car (8).png"
-                alt="Koenigsegg sports car"
-              />
-            </div>
+            <div class="review-content">
+              <div class="review-details">
+                <div class="review-author">
+                  <h3>Skylar Dias</h3>
+                  <p>CEO at Amazon</p>
+                </div>
 
-            <div class="car-details">
-              <div class="car-spec">
-                <img src="assets/icons/gaz-linear.png" alt="" />
-                <span>80L</span>
+                <div class="review-meta">
+                  <span class="review-date">20 July 2022</span>
+                  <span class="review-stars">★★★★<span>☆</span></span>
+                </div>
               </div>
 
-              <div class="car-spec">
-                <img src="assets/icons/Property 1=linear.png" alt="" />
-                <span>Manual</span>
-              </div>
-
-              <div class="car-spec">
-                <img src="assets/icons/profile-2user.png" alt="" />
-                <span>2 People</span>
-              </div>
-            </div>
-
-            <div class="car-card-footer">
-              <div class="price-strike">
-                <p class="car-price">$80.00 <span>/ day</span></p>
-                <p class="strike-price">$100.00</p>
-              </div>
-              <a href="detail.html" class="rent-button">Rental Now</a>
+              <p class="review-text">
+                We are greatly helped by the services of the MORENT Application.
+                Morent has a low price and excellent customer service.
+              </p>
             </div>
           </article>
-        </div>
-      </section>
+
+          <!-- SHOW ALL REVIEWS -->
+          <div class="show-reviews">
+            <button type="button">
+              Show All
+              <span class="show-reviews-arrow">⌄</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- RECENT CAR SECTION -->
+        <section class="popular-cars">
+          <div class="section-heading">
+            <h2>Popular Car</h2>
+            <a href="category.html">View All</a>
+          </div>
+
+          <div class="popular-car-grid">
+            <article class="car-card">
+              <div class="car-card-header">
+                <div>
+                  <h3>Koenigsegg</h3>
+                  <p>Sport</p>
+                </div>
+
+                <img
+                  src="assets/icons/fav 1=linear.png"
+                  alt="Add to favourites"
+                  class="favorite-icon"
+                />
+              </div>
+
+              <div class="car-image">
+                <img
+                  src="assets/images/cars/image 7.png"
+                  alt="Koenigsegg sports car"
+                />
+              </div>
+
+              <div class="car-details">
+                <div class="car-spec">
+                  <img src="assets/icons/gaz-linear.png" alt="" />
+                  <span>90L</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/Property 1=linear.png" alt="" />
+                  <span>Manual</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/profile-2user.png" alt="" />
+                  <span>2 People</span>
+                </div>
+              </div>
+
+              <div class="car-card-footer">
+                <p class="car-price">$99.00 <span>/ day</span></p>
+                <a href="detail.html" class="rent-button">Rental Now</a>
+              </div>
+            </article>
+
+            <!-- SECOND CAR -->
+            <article class="car-card">
+              <div class="car-card-header">
+                <div>
+                  <h3>NISSAN</h3>
+                  <p>Sport</p>
+                </div>
+
+                <img
+                  src="assets/icons/fav 1=linear.png"
+                  alt="Add to favourites"
+                  class="favorite-icon"
+                />
+              </div>
+
+              <div class="car-image">
+                <img
+                  src="assets/images/cars/image 7.png"
+                  alt="Nissan sports car"
+                />
+              </div>
+
+              <div class="car-details">
+                <div class="car-spec">
+                  <img src="assets/icons/gaz-linear.png" alt="" />
+                  <span>80L</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/Property 1=linear.png" alt="" />
+                  <span>Manual</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/profile-2user.png" alt="" />
+                  <span>2 People</span>
+                </div>
+              </div>
+
+              <div class="car-card-footer">
+                <div class="price-strike">
+                  <p class="car-price">$80.00 <span>/ day</span></p>
+                  <p class="strike-price">$100.00</p>
+                </div>
+                <a href="detail.html" class="rent-button">Rental Now</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- RECOMMENDATION CAR SECTION -->
+        <section class="popular-cars">
+          <div class="section-heading">
+            <h2>Recommendation Car</h2>
+            <a href="category.html">View All</a>
+          </div>
+
+          <div class="popular-car-grid">
+            <article class="car-card">
+              <div class="car-card-header">
+                <div>
+                  <h3>CR - V</h3>
+                  <p>SUV</p>
+                </div>
+
+                <img
+                  src="assets/icons/fav 1=linear.png"
+                  alt="Add to favourites"
+                  class="favorite-icon"
+                />
+              </div>
+
+              <div class="car-image">
+                <img src="assets/images/cars/Car (4).png" alt="CR-V car" />
+              </div>
+
+              <div class="car-details">
+                <div class="car-spec">
+                  <img src="assets/icons/gaz-linear.png" alt="" />
+                  <span>90L</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/Property 1=linear.png" alt="" />
+                  <span>Manual</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/profile-2user.png" alt="" />
+                  <span>2 People</span>
+                </div>
+              </div>
+
+              <div class="car-card-footer">
+                <p class="car-price">$99.00 <span>/ day</span></p>
+                <a href="detail.html" class="rent-button">Rental Now</a>
+              </div>
+            </article>
+
+            <!-- SECOND RECOMMENDED CAR -->
+            <article class="car-card">
+              <div class="car-card-header">
+                <div>
+                  <h3>CR - V</h3>
+                  <p>SUV</p>
+                </div>
+
+                <img
+                  src="assets/icons/fav 1=linear.png"
+                  alt="Add to favourites"
+                  class="favorite-icon"
+                />
+              </div>
+
+              <div class="car-image">
+                <img src="assets/images/cars/Car (8).png" alt="CR-V car" />
+              </div>
+
+              <div class="car-details">
+                <div class="car-spec">
+                  <img src="assets/icons/gaz-linear.png" alt="" />
+                  <span>80L</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/Property 1=linear.png" alt="" />
+                  <span>Manual</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/profile-2user.png" alt="" />
+                  <span>2 People</span>
+                </div>
+              </div>
+
+              <div class="car-card-footer">
+                <div class="price-strike">
+                  <p class="car-price">$80.00 <span>/ day</span></p>
+                  <p class="strike-price">$100.00</p>
+                </div>
+                <a href="detail.html" class="rent-button">Rental Now</a>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
     </main>
 
     <!-- Shared Footer -->
