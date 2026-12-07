@@ -94,18 +94,16 @@
   }
 
   /* CATEGORY PAGE - SHOW MORE CARS */
-  @media (min-width: 1024px) {
-    .category-page .show-more-container {
-      position: relative;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      width: 100%;
-    }
+  .category-page .show-more-container {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  }
 
-    .category-page .car-count {
-      position: absolute;
-      right: 0;
-    }
+  .category-page .car-count {
+    position: absolute;
+    right: 0;
   }
 }
