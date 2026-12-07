@@ -80,6 +80,84 @@
     <!-- Category Page Content -->
     <main class="category-page">
       <div class="category-main-content">
+        <aside class="filter-sidebar" aria-label="Car filters">
+          <!-- TYPE FILTER -->
+          <section class="filter-group">
+            <h2>TYPE</h2>
+
+            <label class="filter-option">
+              <input type="checkbox" name="type" value="sport" checked />
+              <span>Sport <span>(10)</span></span>
+            </label>
+
+            <label class="filter-option">
+              <input type="checkbox" name="type" value="suv" checked />
+              <span>SUV <span>(12)</span></span>
+            </label>
+
+            <label class="filter-option">
+              <input type="checkbox" name="type" value="mpv" />
+              <span>MPV <span>(16)</span></span>
+            </label>
+
+            <label class="filter-option">
+              <input type="checkbox" name="type" value="sedan" />
+              <span>Sedan <span>(20)</span></span>
+            </label>
+
+            <label class="filter-option">
+              <input type="checkbox" name="type" value="coupe" />
+              <span>Coupe <span>(14)</span></span>
+            </label>
+
+            <label class="filter-option">
+              <input type="checkbox" name="type" value="hatchback" />
+              <span>Hatchback <span>(14)</span></span>
+            </label>
+          </section>
+
+          <!-- CAPACITY FILTER -->
+          <section class="filter-group">
+            <h2>CAPACITY</h2>
+
+            <label class="filter-option">
+              <input type="checkbox" name="capacity" value="2" checked />
+              <span>2 Person <span>(10)</span></span>
+            </label>
+
+            <label class="filter-option">
+              <input type="checkbox" name="capacity" value="4" />
+              <span>4 Person <span>(14)</span></span>
+            </label>
+
+            <label class="filter-option">
+              <input type="checkbox" name="capacity" value="6" />
+              <span>6 Person <span>(12)</span></span>
+            </label>
+
+            <label class="filter-option">
+              <input type="checkbox" name="capacity" value="8" checked />
+              <span>8 or More <span>(16)</span></span>
+            </label>
+          </section>
+
+          <!-- PRICE FILTER -->
+          <section class="filter-group price-filter">
+            <h2>PRICE</h2>
+
+            <input
+              type="range"
+              name="price"
+              min="0"
+              max="100"
+              value="80"
+              aria-label="Maximum price"
+            />
+
+            <p>Max. $100.00</p>
+          </section>
+        </aside>
+
         <!-- PICK-UP AND DROP-OFF SECTION -->
         <section class="rental-section" aria-label="Rental information">
           <!-- PICK-UP CARD -->
