@@ -503,4 +503,15 @@
   .show-reviews button {
     font-size: 14px;
   }
+
+  .detail-main-content .popular-car-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .detail-main-content .popular-cars {
+    width: 100%;
+    max-width: none;
+    margin: 40px 0 0;
+  }
 }
