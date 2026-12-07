@@ -381,6 +381,10 @@
   font-weight: 700;
 }
 
+.dashboard-sidebar {
+  display: none;
+}
+
 /* Desktop Dashboard */
 @media (min-width: 1024px) {
   .dashboard-sidebar {
