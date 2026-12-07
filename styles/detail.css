@@ -339,4 +339,20 @@
     padding: 24px 22px;
     background-color: var(--card-background);
   }
+
+  .detail-main-content {
+    min-width: 0;
+    padding: 32px;
+  }
+
+  .detail-top-section {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 32px;
+  }
+
+  .car-information {
+    margin-top: 0;
+  }
 }
