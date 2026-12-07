@@ -355,4 +355,19 @@
   .car-information {
     margin-top: 0;
   }
+
+  .gallery-main {
+    min-height: 0;
+    aspect-ratio: 1.37;
+  }
+
+  .main-car-image {
+    width: 90%;
+    max-width: 340px;
+    height: 140px;
+  }
+
+  .gallery-thumbnails img {
+    height: 110px;
+  }
 }
