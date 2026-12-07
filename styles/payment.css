@@ -173,3 +173,172 @@
   font-weight: 700;
   white-space: nowrap;
 }
+
+/* PAYMENT PAGE - DESKTOP LAYOUT */
+@media (min-width: 1024px) {
+  .payment-page {
+    display: grid;
+    grid-template-columns: minmax(0, 1.7fr) minmax(280px, 1fr);
+    grid-template-areas:
+      "billing summary"
+      "rental ."
+      "payment ."
+      "confirmation ."
+      "security .";
+    align-items: start;
+    gap: 20px;
+    width: calc(100% - 40px);
+    max-width: 1312px;
+    margin: 0 auto;
+    padding: 20px 0;
+  }
+
+  .rental-summary {
+    grid-area: summary;
+  }
+
+  .billing-info {
+    grid-area: billing;
+    margin-top: 0;
+  }
+
+  .rental-info {
+    grid-area: rental;
+    margin-top: 0;
+  }
+
+  .payment-method {
+    grid-area: payment;
+    margin-top: 0;
+  }
+
+  .confirmation {
+    grid-area: confirmation;
+    margin-top: 0;
+  }
+
+  .security-message {
+    grid-area: security;
+    margin-top: 0;
+  }
+
+  /* Desktop typography */
+  .section-heading h1 {
+    font-size: 20px;
+  }
+
+  .section-heading p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .payment-section-heading h2 {
+    font-size: 20px;
+  }
+
+  .payment-section-heading p {
+    font-size: 14px;
+  }
+
+  .payment-section-heading > span {
+    font-size: 12px;
+  }
+
+  .form-group label {
+    font-size: 16px;
+  }
+
+  .form-group input,
+  .form-group select {
+    font-size: 14px;
+  }
+
+  .rental-option-heading h3 {
+    font-size: 16px;
+  }
+
+  .payment-option-heading label,
+  .alternative-payment label {
+    font-size: 15px;
+  }
+
+  .confirmation-checkbox span {
+    font-size: 14px;
+  }
+
+  .confirm-rental-button {
+    font-size: 16px;
+  }
+
+  /* Rental summary typography */
+  .summary-car-details h2 {
+    font-size: 20px;
+  }
+
+  .summary-rating span {
+    font-size: 16px;
+  }
+
+  .summary-rating small {
+    font-size: 12px;
+  }
+
+  .price-row span,
+  .price-row strong {
+    font-size: 15px;
+  }
+
+  .promo-code input,
+  .promo-code button {
+    font-size: 14px;
+  }
+
+  .total-price h2 {
+    font-size: 18px;
+  }
+
+  .total-price p {
+    font-size: 12px;
+  }
+
+  .total-price strong {
+    font-size: 26px;
+  }
+
+  /* Security message */
+  .security-message h2 {
+    font-size: 18px;
+  }
+
+  .security-message p {
+    font-size: 13px;
+  }
+
+  /* Billing form - two columns */
+  .billing-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 20px;
+    row-gap: 20px;
+  }
+
+  .billing-form .form-group:nth-child(1) {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .billing-form .form-group:nth-child(2) {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .billing-form .form-group:nth-child(3) {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .billing-form .form-group:nth-child(4) {
+    grid-column: 2;
+    grid-row: 2;
+  }
+}
