@@ -244,7 +244,7 @@ input {
   font-weight: 500;
 }
 
-/*Category and Detail page hamburger navigation */
+/* Category and Detail page hamburger navigation */
 .category-header .header-top {
   flex-wrap: wrap;
 }
@@ -257,6 +257,20 @@ input {
   display: flex;
   align-items: center;
   cursor: pointer;
+}
+
+.card-brands img {
+  display: block;
+  width: 32px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.alternative-payment img {
+  display: block;
+  width: 65px;
+  height: 24px;
+  object-fit: contain;
 }
 
 .category-header .hamburger-menu img {
@@ -477,13 +491,6 @@ input {
   gap: 6px;
 }
 
-.card-brands img {
-  display: block;
-  width: 32px;
-  height: 20px;
-  object-fit: contain;
-}
-
 /* Credit card fields */
 .card-details {
   display: flex;
@@ -500,13 +507,6 @@ input {
   padding: 10px 12px;
   border-radius: var(--radius-medium);
   background-color: var(--page-background);
-}
-
-.alternative-payment img {
-  display: block;
-  width: 65px;
-  height: 24px;
-  object-fit: contain;
 }
 
 /* Confirmation */
@@ -749,14 +749,11 @@ input {
   }
 
   .footer-container {
-    max-width: 1312px;
-    margin: 0 auto;
-  }
-
-  .footer-container {
     display: grid;
     grid-template-columns: 1fr 1.5fr;
     column-gap: 100px;
+    max-width: 1312px;
+    margin: 0 auto;
   }
 
   .footer-brand {
