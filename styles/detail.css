@@ -373,6 +373,16 @@
     cursor: pointer;
   }
 
+  .specification span,
+  .specification strong {
+    font-size: 17px;
+  }
+
+  .car-price span {
+    font-size: 14px;
+    font-weight: 400;
+  }
+
   .filter-option span span {
     color: var(--secondary-400);
   }
@@ -470,15 +480,6 @@
     margin-top: 28px;
   }
 
-  .specification span,
-  .specification strong {
-    font-size: 17px;
-  }
-
-  .car-rent-action {
-    align-items: center;
-  }
-
   .rent-now-button {
     min-width: 150px;
     font-size: 16px;
@@ -487,11 +488,6 @@
   .car-price {
     font-size: 24px;
     font-weight: 700;
-  }
-
-  .car-price span {
-    font-size: 14px;
-    font-weight: 400;
   }
 
   .strike-price {
