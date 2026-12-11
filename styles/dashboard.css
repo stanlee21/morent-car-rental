@@ -446,26 +446,21 @@
   .dashboard-content {
     display: grid;
     grid-template-columns: minmax(0, 1.5fr) minmax(300px, 1fr);
-    grid-template-areas:
-      "detail top"
-      "detail recent";
     align-items: start;
     gap: 24px;
     padding: 32px 24px;
   }
 
-  .detail-rental {
-    grid-area: detail;
-    margin: 0;
+  .dashboard-right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 0;
   }
 
-  .top-rental {
-    grid-area: top;
-    margin: 0;
-  }
-
+  .detail-rental,
+  .top-rental,
   .recent-transactions {
-    grid-area: recent;
     margin: 0;
   }
 }
