@@ -9,10 +9,457 @@
       href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles/common.css">
-    <link rel="stylesheet" href="styles/payment.css" />
     <link rel="stylesheet" href="styles/variables.css" />
-    <title>Payments</title>
+    <link rel="stylesheet" href="styles/common.css" />
+    <link rel="stylesheet" href="styles/style.css" />
+    <link rel="stylesheet" href="styles/payment.css" />
+    <title>MORENT | Payment</title>
   </head>
-  <body></body>
+  <body>
+    <header class="site-header category-header">
+      <div class="header-container">
+        <div class="header-top">
+          <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+
+          <label for="menu-toggle" class="hamburger-menu">
+            <img src="assets/icons/menu.png" alt="Open navigation menu" />
+          </label>
+
+          <a
+            href="dashboard.html"
+            class="profile-link"
+            aria-label="Go to dashboard"
+          >
+            <img src="assets/images/profile/pin.jpeg" alt="" />
+          </a>
+
+          <nav class="main-navigation">
+            <a href="index.html">Home</a>
+            <a href="category.html">Category</a>
+            <a href="detail.html">Car Details</a>
+            <a href="payment.html">Payment</a>
+            <a href="dashboard.html">Dashboard</a>
+          </nav>
+        </div>
+
+        <div class="header-brand">
+          <a href="index.html" class="logo">MORENT</a>
+        </div>
+
+        <div class="header-bottom">
+          <form action="#" class="search-form" method="get">
+            <label for="site-search" class="visually-hidden">
+              Search for cars
+            </label>
+
+            <img
+              src="assets/icons/search 1=linear.png"
+              alt=""
+              class="search-icon"
+            />
+
+            <input
+              type="search"
+              id="site-search"
+              name="search"
+              placeholder="Search something here"
+            />
+          </form>
+
+          <button class="filter-button" type="button" aria-label="Open filters">
+            <img src="assets/icons/setting-2.png" alt="" />
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main starts here -->
+    <main class="payment-page">
+      <!-- Rental Summary -->
+      <section class="rental-summary">
+        <div class="section-heading">
+          <h1>Rental Summary</h1>
+          <p>
+            Prices may change depending on the length of the rental and the
+            price of your rental car.
+          </p>
+        </div>
+
+        <!-- Selected car -->
+        <div class="summary-car">
+          <div class="summary-car-image">
+            <img src="assets/images/cars/Car (1).png" alt="Nissan GT-R" />
+          </div>
+
+          <div class="summary-car-details">
+            <h2>Nissan GT-R</h2>
+
+            <div class="summary-rating">
+              <span>★★★★☆</span>
+              <small>440+ Reviewer</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- Price breakdown -->
+        <div class="price-breakdown">
+          <div class="price-row">
+            <span>Subtotal</span>
+            <strong>$80.00</strong>
+          </div>
+
+          <div class="price-row">
+            <span>Tax</span>
+            <strong>$0</strong>
+          </div>
+        </div>
+
+        <!-- Promo code -->
+        <div class="promo-code">
+          <input
+            type="text"
+            placeholder="Apply promo code"
+            aria-label="Promo code"
+          />
+
+          <button type="button">Apply now</button>
+        </div>
+
+        <!-- Total price -->
+        <div class="total-price">
+          <div>
+            <h2>Total Rental Price</h2>
+            <p>Overall price and includes rental discount</p>
+          </div>
+
+          <strong>$80.00</strong>
+        </div>
+      </section>
+
+      <!-- Billing Information -->
+      <section class="billing-info">
+        <div class="payment-section-heading">
+          <div>
+            <h2>Billing Info</h2>
+            <p>Please enter your billing info</p>
+          </div>
+
+          <span>Step 1 of 4</span>
+        </div>
+
+        <form class="billing-form">
+          <div class="form-group">
+            <label for="billing-name">Name</label>
+            <input
+              type="text"
+              id="billing-name"
+              name="name"
+              placeholder="Your name"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="billing-address">Address</label>
+            <input
+              type="text"
+              id="billing-address"
+              name="address"
+              placeholder="Address"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="billing-phone">Phone Number</label>
+            <input
+              type="tel"
+              id="billing-phone"
+              name="phone"
+              placeholder="Phone number"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="billing-city">Town / City</label>
+            <input
+              type="text"
+              id="billing-city"
+              name="city"
+              placeholder="Town or city"
+            />
+          </div>
+        </form>
+      </section>
+
+      <!-- Rental Information -->
+      <section class="rental-info">
+        <div class="payment-section-heading">
+          <div>
+            <h2>Rental Info</h2>
+            <p>Please select your rental date</p>
+          </div>
+
+          <span>Step 2 of 4</span>
+        </div>
+
+        <form class="rental-form">
+          <!-- Pick-Up -->
+          <div class="rental-option">
+            <div class="rental-option-heading">
+              <span class="radio-indicator"></span>
+              <h3>Pick - Up</h3>
+            </div>
+
+            <div class="form-group">
+              <label for="pickup-location">Locations</label>
+              <select id="pickup-location" name="pickup-location">
+                <option value="" selected disabled>Select your city</option>
+                <option value="yaounde">Yaoundé</option>
+                <option value="douala">Douala</option>
+                <option value="buea">Buea</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="pickup-time">Time</label>
+              <select id="pickup-time" name="pickup-time">
+                <option value="" selected disabled>Select your time</option>
+                <option value="09:00">09:00 AM</option>
+                <option value="12:00">12:00 PM</option>
+                <option value="15:00">03:00 PM</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="pickup-date">Date</label>
+              <input type="date" id="pickup-date" name="pickup-date" />
+            </div>
+          </div>
+
+          <!-- Drop-Off -->
+          <div class="rental-option">
+            <div class="rental-option-heading">
+              <span class="radio-indicator"></span>
+              <h3>Drop - Off</h3>
+            </div>
+
+            <div class="form-group">
+              <label for="dropoff-location">Locations</label>
+              <select id="dropoff-location" name="dropoff-location">
+                <option value="" selected disabled>Select your city</option>
+                <option value="yaounde">Yaoundé</option>
+                <option value="douala">Douala</option>
+                <option value="buea">Buea</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="dropoff-time">Time</label>
+              <select id="dropoff-time" name="dropoff-time">
+                <option value="" selected disabled>Select your time</option>
+                <option value="09:00">09:00 AM</option>
+                <option value="12:00">12:00 PM</option>
+                <option value="15:00">03:00 PM</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="dropoff-date">Date</label>
+              <input type="date" id="dropoff-date" name="dropoff-date" />
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <!-- Payment Method -->
+      <section class="payment-method">
+        <div class="payment-section-heading">
+          <div>
+            <h2>Payment Method</h2>
+            <p>Please enter your payment method</p>
+          </div>
+
+          <span>Step 3 of 4</span>
+        </div>
+
+        <form class="payment-form">
+          <!-- Credit Card -->
+          <div class="payment-option">
+            <div class="payment-option-heading">
+              <label>
+                <input
+                  type="radio"
+                  name="payment-method"
+                  value="credit-card"
+                  checked
+                />
+                Credit Card
+              </label>
+
+              <div class="card-brands">
+                <img src="assets/icons/Visa.png" alt="Visa" />
+              </div>
+            </div>
+
+            <div class="card-details">
+              <div class="form-group">
+                <label for="card-number">Card Number</label>
+                <input
+                  type="text"
+                  id="card-number"
+                  name="card-number"
+                  placeholder="Card number"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="card-holder">Card Holder</label>
+                <input
+                  type="text"
+                  id="card-holder"
+                  name="card-holder"
+                  placeholder="Card holder"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="expiration-date">Expiration Date</label>
+                <input
+                  type="text"
+                  id="expiration-date"
+                  name="expiration-date"
+                  placeholder="DD / MM / YY"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="cvc">CVC</label>
+                <input type="text" id="cvc" name="cvc" placeholder="CVC" />
+              </div>
+            </div>
+          </div>
+
+          <!-- PayPal -->
+          <div class="alternative-payment">
+            <label>
+              <input type="radio" name="payment-method" value="paypal" />
+              PayPal
+            </label>
+
+            <img src="assets/icons/PayPal.png" alt="PayPal" />
+          </div>
+
+          <!-- Bitcoin -->
+          <div class="alternative-payment">
+            <label>
+              <input type="radio" name="payment-method" value="bitcoin" />
+              Bitcoin
+            </label>
+
+            <img src="assets/icons/Bitcoin.png" alt="Bitcoin" />
+          </div>
+        </form>
+      </section>
+
+      <!-- Confirmation -->
+      <section class="confirmation">
+        <div class="payment-section-heading">
+          <div>
+            <h2>Confirmation</h2>
+            <p>
+              We are getting to the end. Just a few clicks and your rental is
+              ready!
+            </p>
+          </div>
+
+          <span>Step 4 of 4</span>
+        </div>
+
+        <div class="confirmation-options">
+          <label class="confirmation-checkbox">
+            <input type="checkbox" name="newsletter" />
+            <span>
+              I agree with sending an Marketing newsletter and No spam,
+              promised!
+            </span>
+          </label>
+
+          <label class="confirmation-checkbox">
+            <input type="checkbox" name="terms" />
+            <span>
+              I agree with our terms and conditions and privacy policy.
+            </span>
+          </label>
+        </div>
+
+        <button type="button" class="confirm-rental-button">Rent Now</button>
+      </section>
+
+      <!-- Security Message -->
+      <section class="security-message">
+        <div class="security-icon" aria-hidden="true">✓</div>
+
+        <h2>All your data are safe</h2>
+
+        <p>
+          We are using the most advanced security to provide you the best
+          experience ever.
+        </p>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">MORENT</a>
+
+          <p>
+            Our vision is to provide convenience and help increase your sales
+            business.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <div class="footer-link-group">
+            <h2>About</h2>
+            <ul>
+              <li><a href="#">How it works</a></li>
+              <li><a href="#">Featured</a></li>
+              <li><a href="#">Partnership</a></li>
+              <li><a href="#">Business Relation</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-link-group">
+            <h2>Socials</h2>
+            <ul>
+              <li><a href="#">Discord</a></li>
+              <li><a href="#">Instagram</a></li>
+              <li><a href="#">Twitter</a></li>
+              <li><a href="#">Facebook</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-link-group">
+            <h2>Community</h2>
+            <ul>
+              <li><a href="#">Events</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Podcast</a></li>
+              <li><a href="#">Invite a friend</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-legal">
+            <a href="#">Privacy &amp; Policy</a>
+            <a href="#">Terms &amp; Condition</a>
+          </div>
+
+          <p class="copyright">©2022 MORENT. All rights reserved</p>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>

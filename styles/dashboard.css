@@ -1,0 +1,466 @@
+/* Dashboard page */
+.dashboard-page {
+  width: 100%;
+  padding: 20px 15px;
+}
+
+/* Detail Rental card */
+.detail-rental {
+  width: 100%;
+  padding: 16px;
+  border-radius: var(--radius-medium);
+  background-color: var(--card-background);
+}
+
+.detail-rental > h1 {
+  margin-bottom: 20px;
+  color: var(--secondary-900);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Rental Map */
+.rental-map {
+  width: 100%;
+  height: 225px;
+  overflow: hidden;
+  border-radius: var(--radius-small);
+}
+
+.rental-map img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Selected Car */
+.dashboard-car {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.dashboard-car-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  width: 96px;
+  height: 54px;
+  overflow: hidden;
+  border-radius: var(--radius-small);
+  background-color: var(--primary-500);
+}
+
+.dashboard-car-image img {
+  display: block;
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+}
+
+.dashboard-car-details {
+  min-width: 0;
+}
+
+.dashboard-car-details h2 {
+  margin-bottom: 5px;
+  color: var(--secondary-900);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.dashboard-car-details p {
+  color: var(--secondary-400);
+  font-size: 10px;
+}
+
+.car-reference {
+  margin-left: auto;
+  color: var(--secondary-400);
+  font-size: 10px;
+}
+
+/* Pick-Up and Drop-Off */
+.dashboard-rental-option {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.dashboard-rental-option .rental-option-heading {
+  margin-bottom: 2px;
+}
+
+.dropoff-indicator {
+  border-color: var(--information-100);
+  background-color: var(--information-500);
+}
+
+/* Rental fields */
+.dashboard-rental-field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.dashboard-rental-field label {
+  color: var(--secondary-900);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.rental-field-value {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 46px;
+  padding: 0 14px;
+  border-radius: var(--radius-small);
+  background-color: var(--page-background);
+  color: var(--secondary-400);
+  font-size: 10px;
+}
+
+.chart-center span {
+  color: var(--secondary-400);
+  font-size: 10px;
+}
+
+.transaction-payment span {
+  color: var(--secondary-400);
+  font-size: 10px;
+}
+
+.rental-field-value span:last-child {
+  font-size: 16px;
+}
+
+/* Total Rental Price */
+.dashboard-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--secondary-100);
+}
+
+.dashboard-total h2 {
+  margin-bottom: 5px;
+  color: var(--secondary-900);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.dashboard-total p {
+  color: var(--secondary-400);
+  font-size: 10px;
+}
+
+.dashboard-total strong {
+  color: var(--secondary-900);
+  font-size: 18px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Top 5 Car Rental */
+.top-rental {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: var(--radius-medium);
+  background-color: var(--card-background);
+}
+
+/* Section heading */
+.top-rental-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.top-rental-header h2 {
+  color: var(--secondary-900);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.top-rental-header button {
+  border: none;
+  background: transparent;
+  color: var(--secondary-400);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Rental chart */
+.rental-chart {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 220px;
+  aspect-ratio: 1;
+  margin: 0 auto 24px;
+}
+
+.rental-chart img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.chart-center {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  pointer-events: none;
+}
+
+.chart-center strong {
+  color: var(--secondary-900);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* Chart legend */
+.rental-chart-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legend-dot {
+  flex-shrink: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.sport-car-dot {
+  background-color: #0d3559;
+}
+
+.suv-dot {
+  background-color: #175d9c;
+}
+
+.coupe-dot {
+  background-color: #2185d5;
+}
+
+.hatchback-dot {
+  background-color: #63a9e8;
+}
+
+.mpv-dot {
+  background-color: #a6c8ed;
+}
+
+.legend-item span:nth-child(2) {
+  flex: 1;
+  color: var(--secondary-400);
+  font-size: 11px;
+}
+
+.legend-item strong {
+  color: var(--secondary-900);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Recent Transactions */
+.recent-transactions {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: var(--radius-medium);
+  background-color: var(--card-background);
+}
+
+/* Section heading */
+.transaction-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.transaction-header h2 {
+  color: var(--secondary-900);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.transaction-header a {
+  color: var(--primary-500);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Transaction list */
+.transaction-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Individual transaction */
+.transaction-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Car image */
+.transaction-car-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  width: 80px;
+  height: 50px;
+  overflow: hidden;
+  border-radius: var(--radius-small);
+  background-color: var(--page-background);
+}
+
+.transaction-car-image img {
+  display: block;
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+}
+
+/* Car details */
+.transaction-details {
+  min-width: 0;
+}
+
+.transaction-details h3 {
+  margin-bottom: 5px;
+  color: var(--secondary-900);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.transaction-details p {
+  color: var(--secondary-400);
+  font-size: 10px;
+}
+
+/* Date and price */
+.transaction-payment {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 7px;
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+.transaction-payment strong {
+  color: var(--secondary-900);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.dashboard-sidebar {
+  display: none;
+}
+
+/* Desktop Dashboard */
+@media (min-width: 1024px) {
+  .dashboard-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 250px;
+    min-height: 100%;
+    padding: 32px 24px;
+    background-color: var(--card-background);
+  }
+
+  .sidebar-section {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .sidebar-section h2 {
+    color: var(--secondary-400);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+  }
+
+  .sidebar-link {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 16px;
+    border-radius: var(--radius-small);
+    color: var(--secondary-400);
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .sidebar-link.active {
+    background-color: var(--primary-500);
+    color: #fff;
+  }
+
+  .logout-link {
+    margin-top: auto;
+  }
+
+  .dashboard-page {
+    display: grid;
+    grid-template-columns: 250px minmax(0, 1fr);
+    align-items: start;
+    gap: 24px;
+    width: 100%;
+    max-width: 1440px;
+    min-height: 100vh;
+    padding: 0;
+    margin: 0 auto;
+    background-color: var(--page-background);
+  }
+
+  .dashboard-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(300px, 1fr);
+    align-items: start;
+    gap: 24px;
+    padding: 32px 24px;
+  }
+
+  .dashboard-right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 0;
+  }
+
+  .detail-rental,
+  .top-rental,
+  .recent-transactions {
+    margin: 0;
+  }
+}

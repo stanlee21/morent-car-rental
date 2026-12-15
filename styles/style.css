@@ -1,0 +1,740 @@
+.home-page {
+  width: 100%;
+  padding: 20px 15px;
+}
+
+.promo-banner {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  overflow: hidden;
+  border-radius: var(--radius-medium);
+  background-color: var(--primary-400);
+  color: var(--card-background);
+}
+
+.promo-content h1 {
+  max-width: 250px;
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.promo-content p {
+  max-width: 260px;
+  margin-bottom: 16px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.promo-button {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: var(--radius-small);
+  background-color: var(--primary-500);
+  color: var(--card-background);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.promo-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.promo-image img {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  object-fit: contain;
+}
+
+.promo-banner-container {
+  display: block;
+  width: calc(100% - 10px);
+  margin: 0 5px;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.promo-banner-container .promo-banner {
+  background-image: url("../assets/images/cars/ad1.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  min-height: 270px;
+  box-sizing: border-box;
+}
+
+.promo-banner-container .promo-banner-secondary {
+  display: none;
+}
+
+.promo-banner-container .promo-image {
+  display: none;
+}
+
+/* ========================================
+  PICK-UP AND DROP-OFF
+======================================== */
+
+.rental-section {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 0 15px;
+  margin-top: 20px;
+}
+
+.rental-card {
+  padding: 24px 20px;
+  border-radius: var(--radius-large);
+  background-color: var(--card-background);
+}
+
+.rental-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.rental-heading h2 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.rental-radio {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.rental-fields {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.rental-field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  padding: 0 10px;
+}
+
+.rental-field:first-child {
+  padding-left: 0;
+}
+
+.rental-field:last-child {
+  padding-right: 0;
+}
+
+.rental-field + .rental-field {
+  border-left: 1px solid var(--secondary-100);
+}
+
+.rental-field label {
+  color: var(--secondary-900);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.rental-field select,
+.rental-field input {
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  color: var(--secondary-400);
+  font-family: var(--font-primary);
+  font-size: 11px;
+}
+
+/* SWAP BUTTON */
+
+.rental-swap {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 1;
+  transform: translate(-50%, -50%);
+}
+
+.rental-swap button {
+  display: flex;
+  width: 64px;
+  height: 64px;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  border-radius: var(--radius-medium);
+  background-color: var(--primary-500);
+  box-shadow: 0 8px 16px rgb(53 99 233 / 20%);
+  cursor: pointer;
+}
+
+.rental-swap img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+/* ==============================
+  POPULAR CARS SECTION
+================================ */
+
+.popular-cars {
+  width: 100%;
+  margin-top: 32px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.section-heading h2 {
+  color: var(--secondary-400);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.section-heading a {
+  color: var(--primary-500);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.popular-car-grid {
+  display: flex;
+  align-items: stretch;
+  gap: 16px;
+  width: 100%;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scrollbar-width: none;
+}
+
+.popular-car-grid::-webkit-scrollbar {
+  display: none;
+}
+
+.popular-car-grid .car-card {
+  flex: 0 0 70%;
+  padding: 20px;
+  border-radius: var(--radius-large);
+  background-color: var(--card-background);
+}
+
+.car-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.car-card-header h3 {
+  color: var(--secondary-900);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.car-card-header p {
+  margin-top: 4px;
+  color: var(--secondary-400);
+  font-size: 12px;
+}
+
+.favorite-icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.car-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 120px;
+  margin: 20px 0;
+}
+
+.car-image img {
+  display: block;
+  width: 100%;
+  max-width: 260px;
+  height: 100%;
+  object-fit: contain;
+}
+
+.car-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+.car-spec {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+  color: var(--secondary-400);
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.car-spec img {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.car-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.car-price {
+  color: var(--secondary-900);
+  font-size: 18px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.car-price span {
+  color: var(--secondary-400);
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.rent-button {
+  display: inline-block;
+  flex-shrink: 0;
+  padding: 12px 14px;
+  border-radius: var(--radius-small);
+  background-color: var(--primary-500);
+  color: var(--card-background);
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.price-strike {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.strike-price {
+  color: var(--secondary-400);
+  font-size: 11px;
+  text-decoration: line-through;
+}
+
+/* ==============================
+  RECOMMENDED CARS SECTION
+================================ */
+
+.recommended-cars {
+  width: 100%;
+  margin-top: 32px;
+}
+
+.recommended-cars .section-heading {
+  margin-bottom: 16px;
+}
+
+.recommended-cars .section-heading h2 {
+  color: var(--secondary-400);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.recommended-car-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.recommended-card {
+  width: 100%;
+  padding: 16px;
+  border-radius: var(--radius-medium);
+  background-color: var(--card-background);
+}
+
+.recommended-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.recommended-card-header h3 {
+  color: var(--secondary-900);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.recommended-card-header p {
+  margin-top: 3px;
+  color: var(--secondary-400);
+  font-size: 10px;
+}
+
+.recommended-card-body {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.recommended-car-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+  height: 65px;
+}
+
+.recommended-car-image img {
+  display: block;
+  width: 100%;
+  max-width: 160px;
+  height: 100%;
+  object-fit: contain;
+}
+
+.recommended-car-specs {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.recommended-car-specs .car-spec {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--secondary-400);
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+.recommended-car-specs .car-spec img {
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.recommended-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.recommended-card-footer .car-price {
+  color: var(--secondary-900);
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.recommended-card-footer .car-price span {
+  color: var(--secondary-400);
+  font-size: 9px;
+  font-weight: 400;
+}
+
+/* Rental button */
+
+.recommended-card-footer .rent-button {
+  flex-shrink: 0;
+  padding: 8px 12px;
+  border-radius: var(--radius-small);
+  background-color: var(--primary-500);
+  color: var(--card-background);
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Discounted price */
+
+.recommended-card-footer .price-strike {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.recommended-card-footer .strike-price {
+  color: var(--secondary-400);
+  font-size: 9px;
+  text-decoration: line-through;
+}
+
+.show-more-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 24px;
+  padding: 0 20px;
+}
+
+.show-more-button {
+  display: inline-block;
+  padding: 10px 14px;
+  border-radius: var(--radius-small);
+  background-color: var(--primary-500);
+  color: var(--card-background);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.car-count {
+  color: var(--secondary-400);
+  font-size: 10px;
+}
+
+/* Desktop layout */
+@media (min-width: 1024px) {
+  .promo-banner-secondary {
+    background-image: url("../assets/images/cars/BG.png");
+  }
+
+  .promo-banner-container .promo-banner-secondary {
+    display: block;
+  }
+
+  .promo-banner-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+    width: calc(100% - 128px);
+    max-width: 1312px;
+    margin: 32px auto;
+  }
+
+  .promo-banner {
+    position: relative;
+    width: 100%;
+    height: 360px;
+    padding: 28px 24px;
+    overflow: hidden;
+    border-radius: 10px;
+    background-image: url("../assets/images/cars/ad1.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+  }
+
+  .promo-banner-secondary .promo-car-image {
+    position: absolute;
+    right: 80px;
+    bottom: 20px;
+    width: 60%;
+    z-index: 0;
+  }
+
+  .recommended-car-image img {
+    max-width: 220px;
+  }
+
+  .promo-banner-secondary .promo-car-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .promo-image {
+    display: none;
+  }
+
+  .promo-content {
+    position: relative;
+    z-index: 1;
+    max-width: 300px;
+  }
+
+  .promo-content h1,
+  .promo-content h2 {
+    font-family: var(--font-primary);
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin-bottom: 16px;
+  }
+
+  .promo-content p {
+    font-family: var(--font-primary);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.4;
+    margin-bottom: 20px;
+  }
+
+  .promo-button {
+    display: inline-block;
+    font-family: var(--font-primary);
+    font-size: 16px;
+    font-weight: 600;
+    padding: 12px 24px;
+  }
+
+  /* ========================================
+  DESKTOP PICK-UP AND DROP-OFF
+======================================== */
+  .rental-section {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 64px minmax(0, 1fr);
+    align-items: center;
+    gap: 32px;
+    width: calc(100% - 128px);
+    max-width: 1312px;
+    padding: 0;
+    margin: 32px auto 0;
+  }
+
+  .rental-card {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .rental-swap {
+    position: static;
+    transform: none;
+  }
+
+  /* POPULAR CARS - DESKTOP */
+
+  .popular-cars {
+    width: calc(100% - 128px);
+    max-width: 1312px;
+    margin: 40px auto 0;
+  }
+
+  .section-heading {
+    margin-bottom: 24px;
+  }
+
+  .section-heading h2 {
+    font-size: 20px;
+  }
+
+  .section-heading a {
+    font-size: 14px;
+  }
+
+  .popular-car-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 32px;
+    overflow: visible;
+    padding-bottom: 0;
+  }
+
+  .popular-car-grid .car-card {
+    width: 100%;
+    min-width: 0;
+    padding: 20px;
+  }
+
+  /* RECOMMENDED CARS - DESKTOP */
+
+  .recommended-cars {
+    width: calc(100% - 128px);
+    max-width: 1312px;
+    margin: 40px auto 0;
+  }
+
+  .recommended-cars .section-heading {
+    margin-bottom: 24px;
+  }
+
+  .recommended-cars .section-heading h2 {
+    font-size: 20px;
+  }
+
+  .recommended-car-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 32px;
+    width: 100%;
+  }
+
+  .recommended-card {
+    width: 100%;
+    min-width: 0;
+    min-height: 320px;
+    padding: 20px;
+  }
+
+  .recommended-card-header h3 {
+    font-size: 18px;
+  }
+
+  .recommended-card-header p {
+    font-size: 13px;
+  }
+
+  .recommended-card-body {
+    gap: 16px;
+    margin: 24px 0;
+  }
+
+  .recommended-car-image {
+    height: 120px;
+  }
+
+  .recommended-car-specs {
+    gap: 10px;
+  }
+
+  .recommended-car-specs .car-spec {
+    font-size: 12px;
+  }
+
+  .recommended-car-specs .car-spec img {
+    width: 16px;
+    height: 16px;
+  }
+
+  .recommended-card-footer .car-price {
+    font-size: 17px;
+  }
+
+  .recommended-card-footer .car-price span {
+    font-size: 11px;
+  }
+
+  .recommended-card-footer .rent-button {
+    padding: 10px 16px;
+    font-size: 13px;
+  }
+}

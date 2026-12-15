@@ -1,6 +1,10 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <meta
+      name="description"
+      content="Discover and rent your ideal car with MORENT. Explore our selection of quality vehicles."
+    />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -9,11 +13,1018 @@
       href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles/common.css">
-    <link rel="stylesheet" href="styles/style.css" />
     <link rel="stylesheet" href="styles/variables.css" />
+    <link rel="stylesheet" href="styles/common.css" />
+    <link rel="stylesheet" href="styles/style.css" />
 
     <title>Morent Car Rentals</title>
   </head>
-  <body></body>
+  <body>
+    <header class="site-header category-header">
+      <div class="header-container">
+        <!-- Mobile menu, profile and desktop profile -->
+        <div class="header-top">
+          <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+
+          <label for="menu-toggle" class="hamburger-menu">
+            <img src="assets/icons/menu.png" alt="Open navigation menu" />
+          </label>
+
+          <a
+            href="dashboard.html"
+            class="profile-link"
+            aria-label="Go to dashboard"
+          >
+            <img src="assets/images/profile/pin.jpeg" alt="" />
+          </a>
+
+          <nav class="main-navigation">
+            <a href="index.html">Home</a>
+            <a href="category.html">Category</a>
+            <a href="detail.html">Car Details</a>
+            <a href="payment.html">Payment</a>
+            <a href="dashboard.html">Dashboard</a>
+          </nav>
+        </div>
+
+        <!-- Logo -->
+        <div class="header-brand">
+          <a href="index.html" class="logo">MORENT</a>
+        </div>
+
+        <!-- Search bar -->
+        <div class="header-bottom">
+          <form action="#" class="search-form" method="get">
+            <label for="site-search" class="visually-hidden">
+              Search for cars
+            </label>
+
+            <img
+              src="assets/icons/search 1=linear.png"
+              alt=""
+              class="search-icon"
+            />
+
+            <input
+              type="search"
+              id="site-search"
+              name="search"
+              placeholder="Search something here"
+            />
+          </form>
+
+          <button class="filter-button" type="button" aria-label="Open filters">
+            <img src="assets/icons/setting-2.png" alt="" />
+          </button>
+        </div>
+
+        <!-- Desktop action icons -->
+        <div class="header-actions">
+          <a href="#" aria-label="Favourite cars">
+            <img src="assets/icons/fav 1=linear.png" alt="" />
+          </a>
+
+          <button type="button" aria-label="Notifications">
+            <img src="assets/icons/notification-linear.png" alt="" />
+          </button>
+
+          <button type="button" aria-label="Settings">
+            <img src="assets/icons/tool-linear.png" alt="" />
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- main section -->
+
+    <main class="home-page">
+      <section class="promo-banner-container">
+        <!-- First promotional card -->
+        <div class="promo-banner">
+          <div class="promo-content">
+            <h2>The Best Platform for Car Rental</h2>
+
+            <p>
+              Ease of doing a car rental safely and reliably. Of course at a low
+              price.
+            </p>
+
+            <a href="category.html" class="promo-button"> Rental Car </a>
+          </div>
+
+          <div class="promo-image">
+            <img
+              src="assets/images/cars/image 7.png"
+              alt="Car available for rent"
+            />
+          </div>
+        </div>
+
+        <!-- Second promotional card -->
+        <div class="promo-banner promo-banner-secondary">
+          <div class="promo-content">
+            <h2>Easy way to rent a car at a low price</h2>
+
+            <p>
+              Providing cheap car rental services and safe and comfortable
+              facilities.
+            </p>
+
+            <a href="category.html" class="promo-button"> Rental Car </a>
+          </div>
+          <div class="promo-car-image">
+            <img
+              src="assets/images/cars/Car (1).png"
+              alt="Car available for rent"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- PICK-UP AND DROP-OFF SECTION -->
+      <section class="rental-section" aria-label="Rental information">
+        <!-- PICK-UP CARD -->
+        <div class="rental-card">
+          <div class="rental-heading">
+            <img src="assets/icons/Mark.png" alt="" class="rental-radio" />
+            <h2>Pick - Up</h2>
+          </div>
+
+          <div class="rental-fields">
+            <div class="rental-field">
+              <label for="pickup-location">Locations</label>
+              <select id="pickup-location" name="pickup-location">
+                <option value="semarang" selected>Semarang</option>
+              </select>
+            </div>
+
+            <div class="rental-field">
+              <label for="pickup-date">Date</label>
+              <input type="date" id="pickup-date" name="pickup-date" />
+            </div>
+
+            <div class="rental-field">
+              <label for="pickup-time">Time</label>
+              <input type="time" id="pickup-time" name="pickup-time" />
+            </div>
+          </div>
+        </div>
+
+        <!-- SWAP BUTTON -->
+        <div class="rental-swap">
+          <button type="button" aria-label="Swap pick-up and drop-off">
+            <img src="assets/icons/Swap.png" alt="" />
+          </button>
+        </div>
+
+        <!-- DROP-OFF CARD -->
+        <div class="rental-card">
+          <div class="rental-heading">
+            <img src="assets/icons/Mark.png" alt="" class="rental-radio" />
+            <h2>Drop - Off</h2>
+          </div>
+
+          <div class="rental-fields">
+            <div class="rental-field">
+              <label for="dropoff-location">Locations</label>
+              <select id="dropoff-location" name="dropoff-location">
+                <option value="semarang" selected>Semarang</option>
+              </select>
+            </div>
+
+            <div class="rental-field">
+              <label for="dropoff-date">Date</label>
+              <input type="date" id="dropoff-date" name="dropoff-date" />
+            </div>
+
+            <div class="rental-field">
+              <label for="dropoff-time">Time</label>
+              <input type="time" id="dropoff-time" name="dropoff-time" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- POPULAR CAR SETION -->
+      <section class="popular-cars">
+        <div class="section-heading">
+          <h2>Popular Car</h2>
+          <a href="category.html">View All</a>
+        </div>
+
+        <!-- Popular car flex grid -->
+        <div class="popular-car-grid">
+          <article class="car-card">
+            <div class="car-card-header">
+              <div>
+                <h3>Koenigsegg</h3>
+                <p>Sport</p>
+              </div>
+
+              <img
+                src="assets/icons/fav 1=linear.png"
+                alt="Add to favourites"
+                class="favorite-icon"
+              />
+            </div>
+
+            <div class="car-image">
+              <img
+                src="assets/images/cars/image 7.png"
+                alt="Koenigsegg sports car"
+              />
+            </div>
+
+            <div class="car-details">
+              <div class="car-spec">
+                <img src="assets/icons/gaz-linear.png" alt="" />
+                <span>90L</span>
+              </div>
+
+              <div class="car-spec">
+                <img src="assets/icons/Property 1=linear.png" alt="" />
+                <span>Manual</span>
+              </div>
+
+              <div class="car-spec">
+                <img src="assets/icons/profile-2user.png" alt="" />
+                <span>2 People</span>
+              </div>
+            </div>
+
+            <div class="car-card-footer">
+              <p class="car-price">$99.00 <span>/ day</span></p>
+              <a href="detail.html" class="rent-button">Rental Now</a>
+            </div>
+          </article>
+
+          <!-- Second car card -->
+          <article class="car-card">
+            <div class="car-card-header">
+              <div>
+                <h3>NISSAN</h3>
+                <p>Sport</p>
+              </div>
+
+              <img
+                src="assets/icons/fav 1=linear.png"
+                alt="Add to favourites"
+                class="favorite-icon"
+              />
+            </div>
+
+            <div class="car-image">
+              <img
+                src="assets/images/cars/Car (1).png"
+                alt="Koenigsegg sports car"
+              />
+            </div>
+
+            <div class="car-details">
+              <div class="car-spec">
+                <img src="assets/icons/gaz-linear.png" alt="" />
+                <span>80L</span>
+              </div>
+
+              <div class="car-spec">
+                <img src="assets/icons/Property 1=linear.png" alt="" />
+                <span>Manual</span>
+              </div>
+
+              <div class="car-spec">
+                <img src="assets/icons/profile-2user.png" alt="" />
+                <span>2 People</span>
+              </div>
+            </div>
+
+            <div class="car-card-footer">
+              <div class="price-strike">
+                <p class="car-price">$80.00 <span>/ day</span></p>
+                <p class="strike-price">$100.00</p>
+              </div>
+              <a href="detail.html" class="rent-button">Rental Now</a>
+            </div>
+          </article>
+
+          <!-- Third car section -->
+          <article class="car-card">
+            <div class="car-card-header">
+              <div>
+                <h3>NISSAN</h3>
+                <p>Sport</p>
+              </div>
+
+              <img
+                src="assets/icons/fav 1=linear.png"
+                alt="Add to favourites"
+                class="favorite-icon"
+              />
+            </div>
+
+            <div class="car-image">
+              <img
+                src="assets/images/cars/Car.png"
+                alt="Koenigsegg sports car"
+              />
+            </div>
+
+            <div class="car-details">
+              <div class="car-spec">
+                <img src="assets/icons/gaz-linear.png" alt="" />
+                <span>70L</span>
+              </div>
+
+              <div class="car-spec">
+                <img src="assets/icons/Property 1=linear.png" alt="" />
+                <span>Manual</span>
+              </div>
+
+              <div class="car-spec">
+                <img src="assets/icons/profile-2user.png" alt="" />
+                <span>4 People</span>
+              </div>
+            </div>
+
+            <div class="car-card-footer">
+              <p class="car-price">$80.00 <span>/ day</span></p>
+              <a href="detail.html" class="rent-button">Rental Now</a>
+            </div>
+          </article>
+
+          <!-- Fourth car section -->
+          <article class="car-card">
+            <div class="car-card-header">
+              <div>
+                <h3>NISSAN</h3>
+                <p>Sport</p>
+              </div>
+
+              <img
+                src="assets/icons/fav 1=linear.png"
+                alt="Add to favourites"
+                class="favorite-icon"
+              />
+            </div>
+
+            <div class="car-image">
+              <img
+                src="assets/images/cars/Car (1).png"
+                alt="Koenigsegg sports car"
+              />
+            </div>
+
+            <div class="car-details">
+              <div class="car-spec">
+                <img src="assets/icons/gaz-linear.png" alt="" />
+                <span>80L</span>
+              </div>
+
+              <div class="car-spec">
+                <img src="assets/icons/Property 1=linear.png" alt="" />
+                <span>Manual</span>
+              </div>
+
+              <div class="car-spec">
+                <img src="assets/icons/profile-2user.png" alt="" />
+                <span>2 People</span>
+              </div>
+            </div>
+
+            <div class="car-card-footer">
+              <div class="price-strike">
+                <p class="car-price">$80.00 <span>/ day</span></p>
+                <p class="strike-price">$100.00</p>
+              </div>
+              <a href="detail.html" class="rent-button">Rental Now</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- RECOMMENDED CARS SECTION -->
+      <section class="recommended-cars">
+        <div class="section-heading">
+          <h2>Recommendation Car</h2>
+        </div>
+
+        <div class="recommended-car-grid">
+          <article class="recommended-card">
+            <div class="recommended-card-header">
+              <div>
+                <h3>All New Rush</h3>
+                <p>SUV</p>
+              </div>
+
+              <img
+                src="assets/icons/fav 1=linear.png"
+                alt="Add to favourites"
+                class="favorite-icon"
+              />
+            </div>
+
+            <div class="recommended-card-body">
+              <div class="recommended-car-image">
+                <img
+                  src="assets/images/cars/Car (2).png"
+                  alt="All New Rush car"
+                />
+              </div>
+
+              <div class="recommended-car-specs">
+                <div class="car-spec">
+                  <img src="assets/icons/gaz-linear.png" alt="" />
+                  <span>70L</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/Property 1=linear.png" alt="" />
+                  <span>Manual</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/profile-2user.png" alt="" />
+                  <span>6 People</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="recommended-card-footer">
+              <p class="car-price">$72.00 <span>/ day</span></p>
+              <a href="detail.html" class="rent-button">Rental Now</a>
+            </div>
+          </article>
+
+          <article class="recommended-card">
+            <div class="recommended-card-header">
+              <div>
+                <h3>All New Rush</h3>
+                <p>SUV</p>
+              </div>
+
+              <img
+                src="assets/icons/fav 1=linear.png"
+                alt="Add to favourites"
+                class="favorite-icon"
+              />
+            </div>
+
+            <div class="recommended-card-body">
+              <div class="recommended-car-image">
+                <img
+                  src="assets/images/cars/Car (2).png"
+                  alt="All New Rush car"
+                />
+              </div>
+
+              <div class="recommended-car-specs">
+                <div class="car-spec">
+                  <img src="assets/icons/gaz-linear.png" alt="" />
+                  <span>70L</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/Property 1=linear.png" alt="" />
+                  <span>Manual</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/profile-2user.png" alt="" />
+                  <span>6 People</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="recommended-card-footer">
+              <p class="car-price">$72.00 <span>/ day</span></p>
+              <a href="detail.html" class="rent-button">Rental Now</a>
+            </div>
+          </article>
+
+          <article class="recommended-card">
+            <div class="recommended-card-header">
+              <div>
+                <h3>All New Rush</h3>
+                <p>SUV</p>
+              </div>
+
+              <img
+                src="assets/icons/fav 1=linear.png"
+                alt="Add to favourites"
+                class="favorite-icon"
+              />
+            </div>
+
+            <div class="recommended-card-body">
+              <div class="recommended-car-image">
+                <img
+                  src="assets/images/cars/Car (2).png"
+                  alt="All New Rush car"
+                />
+              </div>
+
+              <div class="recommended-car-specs">
+                <div class="car-spec">
+                  <img src="assets/icons/gaz-linear.png" alt="" />
+                  <span>70L</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/Property 1=linear.png" alt="" />
+                  <span>Manual</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/profile-2user.png" alt="" />
+                  <span>6 People</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="recommended-card-footer">
+              <p class="car-price">$72.00 <span>/ day</span></p>
+              <a href="detail.html" class="rent-button">Rental Now</a>
+            </div>
+          </article>
+
+          <article class="recommended-card">
+            <div class="recommended-card-header">
+              <div>
+                <h3>All New Rush</h3>
+                <p>SUV</p>
+              </div>
+
+              <img
+                src="assets/icons/fav 1=linear.png"
+                alt="Add to favourites"
+                class="favorite-icon"
+              />
+            </div>
+
+            <div class="recommended-card-body">
+              <div class="recommended-car-image">
+                <img
+                  src="assets/images/cars/Car (2).png"
+                  alt="All New Rush car"
+                />
+              </div>
+
+              <div class="recommended-car-specs">
+                <div class="car-spec">
+                  <img src="assets/icons/gaz-linear.png" alt="" />
+                  <span>70L</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/Property 1=linear.png" alt="" />
+                  <span>Manual</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/profile-2user.png" alt="" />
+                  <span>6 People</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="recommended-card-footer">
+              <p class="car-price">$72.00 <span>/ day</span></p>
+              <a href="detail.html" class="rent-button">Rental Now</a>
+            </div>
+          </article>
+
+          <article class="recommended-card">
+            <div class="recommended-card-header">
+              <div>
+                <h3>All New Rush</h3>
+                <p>SUV</p>
+              </div>
+
+              <img
+                src="assets/icons/fav 1=linear.png"
+                alt="Add to favourites"
+                class="favorite-icon"
+              />
+            </div>
+
+            <div class="recommended-card-body">
+              <div class="recommended-car-image">
+                <img
+                  src="assets/images/cars/Car (2).png"
+                  alt="All New Rush car"
+                />
+              </div>
+
+              <div class="recommended-car-specs">
+                <div class="car-spec">
+                  <img src="assets/icons/gaz-linear.png" alt="" />
+                  <span>70L</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/Property 1=linear.png" alt="" />
+                  <span>Manual</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/profile-2user.png" alt="" />
+                  <span>6 People</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="recommended-card-footer">
+              <p class="car-price">$72.00 <span>/ day</span></p>
+              <a href="detail.html" class="rent-button">Rental Now</a>
+            </div>
+          </article>
+
+          <article class="recommended-card">
+            <div class="recommended-card-header">
+              <div>
+                <h3>All New Rush</h3>
+                <p>SUV</p>
+              </div>
+
+              <img
+                src="assets/icons/fav 1=linear.png"
+                alt="Add to favourites"
+                class="favorite-icon"
+              />
+            </div>
+
+            <div class="recommended-card-body">
+              <div class="recommended-car-image">
+                <img
+                  src="assets/images/cars/Car (2).png"
+                  alt="All New Rush car"
+                />
+              </div>
+
+              <div class="recommended-car-specs">
+                <div class="car-spec">
+                  <img src="assets/icons/gaz-linear.png" alt="" />
+                  <span>70L</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/Property 1=linear.png" alt="" />
+                  <span>Manual</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/profile-2user.png" alt="" />
+                  <span>6 People</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="recommended-card-footer">
+              <p class="car-price">$72.00 <span>/ day</span></p>
+              <a href="detail.html" class="rent-button">Rental Now</a>
+            </div>
+          </article>
+
+          <article class="recommended-card">
+            <div class="recommended-card-header">
+              <div>
+                <h3>All New Rush</h3>
+                <p>SUV</p>
+              </div>
+
+              <img
+                src="assets/icons/fav 1=linear.png"
+                alt="Add to favourites"
+                class="favorite-icon"
+              />
+            </div>
+
+            <div class="recommended-card-body">
+              <div class="recommended-car-image">
+                <img
+                  src="assets/images/cars/Car (2).png"
+                  alt="All New Rush car"
+                />
+              </div>
+
+              <div class="recommended-car-specs">
+                <div class="car-spec">
+                  <img src="assets/icons/gaz-linear.png" alt="" />
+                  <span>70L</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/Property 1=linear.png" alt="" />
+                  <span>Manual</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/profile-2user.png" alt="" />
+                  <span>6 People</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="recommended-card-footer">
+              <p class="car-price">$72.00 <span>/ day</span></p>
+              <a href="detail.html" class="rent-button">Rental Now</a>
+            </div>
+          </article>
+
+          <article class="recommended-card">
+            <div class="recommended-card-header">
+              <div>
+                <h3>All New Rush</h3>
+                <p>SUV</p>
+              </div>
+
+              <img
+                src="assets/icons/fav 1=linear.png"
+                alt="Add to favourites"
+                class="favorite-icon"
+              />
+            </div>
+
+            <div class="recommended-card-body">
+              <div class="recommended-car-image">
+                <img
+                  src="assets/images/cars/Car (2).png"
+                  alt="All New Rush car"
+                />
+              </div>
+
+              <div class="recommended-car-specs">
+                <div class="car-spec">
+                  <img src="assets/icons/gaz-linear.png" alt="" />
+                  <span>70L</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/Property 1=linear.png" alt="" />
+                  <span>Manual</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/profile-2user.png" alt="" />
+                  <span>6 People</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="recommended-card-footer">
+              <p class="car-price">$72.00 <span>/ day</span></p>
+              <a href="detail.html" class="rent-button">Rental Now</a>
+            </div>
+          </article>
+
+          <article class="recommended-card">
+            <div class="recommended-card-header">
+              <div>
+                <h3>CR - V</h3>
+                <p>SUV</p>
+              </div>
+
+              <img
+                src="assets/icons/fav 1=linear.png"
+                alt="Add to favourites"
+                class="favorite-icon"
+              />
+            </div>
+
+            <div class="recommended-card-body">
+              <div class="recommended-car-image">
+                <img
+                  src="assets/images/cars/Car (4).png"
+                  alt="All New Rush car"
+                />
+              </div>
+
+              <div class="recommended-car-specs">
+                <div class="car-spec">
+                  <img src="assets/icons/gaz-linear.png" alt="" />
+                  <span>80L</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/Property 1=linear.png" alt="" />
+                  <span>Manual</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/profile-2user.png" alt="" />
+                  <span>6 People</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="recommended-card-footer">
+              <p class="car-price">$80.00 <span>/ day</span></p>
+              <a href="detail.html" class="rent-button">Rental Now</a>
+            </div>
+          </article>
+
+          <article class="recommended-card">
+            <div class="recommended-card-header">
+              <div>
+                <h3>All New Terios</h3>
+                <p>SUV</p>
+              </div>
+
+              <img
+                src="assets/icons/fav 1=linear.png"
+                alt="Add to favourites"
+                class="favorite-icon"
+              />
+            </div>
+
+            <div class="recommended-card-body">
+              <div class="recommended-car-image">
+                <img
+                  src="assets/images/cars/Car (3).png"
+                  alt="All New Rush car"
+                />
+              </div>
+
+              <div class="recommended-car-specs">
+                <div class="car-spec">
+                  <img src="assets/icons/gaz-linear.png" alt="" />
+                  <span>90L</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/Property 1=linear.png" alt="" />
+                  <span>Manual</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/profile-2user.png" alt="" />
+                  <span>6 People</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="recommended-card-footer">
+              <p class="car-price">$74.00 <span>/ day</span></p>
+              <a href="detail.html" class="rent-button">Rental Now</a>
+            </div>
+          </article>
+
+          <article class="recommended-card">
+            <div class="recommended-card-header">
+              <div>
+                <h3>New MG ZS</h3>
+                <p>SUV</p>
+              </div>
+
+              <img
+                src="assets/icons/fav 1=linear.png"
+                alt="Add to favourites"
+                class="favorite-icon"
+              />
+            </div>
+
+            <div class="recommended-card-body">
+              <div class="recommended-car-image">
+                <img
+                  src="assets/images/cars/Car (8).png"
+                  alt="All New Rush car"
+                />
+              </div>
+
+              <div class="recommended-car-specs">
+                <div class="car-spec">
+                  <img src="assets/icons/gaz-linear.png" alt="" />
+                  <span>80L</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/Property 1=linear.png" alt="" />
+                  <span>Manual</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/profile-2user.png" alt="" />
+                  <span>6 People</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="recommended-card-footer">
+              <p class="car-price">$80.00 <span>/ day</span></p>
+              <a href="detail.html" class="rent-button">Rental Now</a>
+            </div>
+          </article>
+
+          <article class="recommended-card">
+            <div class="recommended-card-header">
+              <div>
+                <h3>MG ZS Exclusive</h3>
+                <p>Hatchback</p>
+              </div>
+
+              <img
+                src="assets/icons/fav 1=linear.png"
+                alt="Add to favourites"
+                class="favorite-icon"
+              />
+            </div>
+
+            <div class="recommended-card-body">
+              <div class="recommended-car-image">
+                <img
+                  src="assets/images/cars/Car (7).png"
+                  alt="All New Rush car"
+                />
+              </div>
+
+              <div class="recommended-car-specs">
+                <div class="car-spec">
+                  <img src="assets/icons/gaz-linear.png" alt="" />
+                  <span>70L</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/Property 1=linear.png" alt="" />
+                  <span>Manual</span>
+                </div>
+
+                <div class="car-spec">
+                  <img src="assets/icons/profile-2user.png" alt="" />
+                  <span>4 People</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="recommended-card-footer">
+              <div class="price-strike">
+                <p class="car-price">$76.00 <span>/ day</span></p>
+                <p class="strike-price">$80.00</p>
+              </div>
+
+              <a href="detail.html" class="rent-button">Rental Now</a>
+            </div>
+          </article>
+
+          <div class="show-more-container">
+            <a href="category.html" class="show-more-button"> Show More Car </a>
+
+            <span class="car-count">120 Car</span>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <div class="footer-container">
+          <div class="footer-brand">
+            <a href="index.html" class="footer-logo">MORENT</a>
+
+            <p>
+              Our vision is to provide convenience and help increase your sales
+              business.
+            </p>
+          </div>
+
+          <div class="footer-links">
+            <div class="footer-link-group">
+              <h2>About</h2>
+              <ul>
+                <li><a href="#">How it works</a></li>
+                <li><a href="#">Featured</a></li>
+                <li><a href="#">Partnership</a></li>
+                <li><a href="#">Business Relation</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-link-group">
+              <h2>Socials</h2>
+              <ul>
+                <li><a href="#">Discord</a></li>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Twitter</a></li>
+                <li><a href="#">Facebook</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-link-group">
+              <h2>Community</h2>
+              <ul>
+                <li><a href="#">Events</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Podcast</a></li>
+                <li><a href="#">Invite a friend</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <div class="footer-legal">
+              <a href="#">Privacy &amp; Policy</a>
+              <a href="#">Terms &amp; Condition</a>
+            </div>
+
+            <p class="copyright">©2022 MORENT. All rights reserved</p>
+          </div>
+        </div>
+      </footer>
+    </main>
+  </body>
 </html>
